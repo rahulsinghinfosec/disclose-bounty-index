@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:55:07+00:00",
+  "generated_at": "2026-12-04T17:07:36+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -5758,8 +5758,8 @@
       "name": "Kaartje2go",
       "slug": "kaartje2go-0de53d",
       "url": "https://directory.disclose.io/o/kaartje2go-0de53d",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "met",
+      "state": "met",
       "maturity_level": 4,
       "maturity_score": 91.67,
       "claimed": false
@@ -11778,8 +11778,8 @@
       "name": "viathinksoft (viathinksoft.com)",
       "slug": "viathinksoft-viathinksoft-com-afc2a1",
       "url": "https://directory.disclose.io/o/viathinksoft-viathinksoft-com-afc2a1",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "met",
+      "state": "met",
       "maturity_level": 2,
       "maturity_score": 46.67,
       "claimed": false
@@ -11789,7 +11789,7 @@
       "slug": "videoonline-edu-lmu-5368fc",
       "url": "https://directory.disclose.io/o/videoonline-edu-lmu-5368fc",
       "evidence": "api",
-      "state": "offers_bounty=true",
+      "state": "api_only",
       "maturity_level": 1,
       "maturity_score": 20.0,
       "claimed": false
@@ -11828,8 +11828,8 @@
       "name": "Vimexx",
       "slug": "vimexx-3497b3",
       "url": "https://directory.disclose.io/o/vimexx-3497b3",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
       "maturity_score": 66.1,
       "claimed": false
@@ -11858,8 +11858,8 @@
       "name": "Visser & Visser",
       "slug": "visser-visser-9cc6df",
       "url": "https://directory.disclose.io/o/visser-visser-9cc6df",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "met",
+      "state": "met",
       "maturity_level": 4,
       "maturity_score": 91.67,
       "claimed": false
@@ -11868,8 +11868,8 @@
       "name": "visualenc",
       "slug": "visualenc-fed1b0",
       "url": "https://directory.disclose.io/o/visualenc-fed1b0",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "met",
+      "state": "met",
       "maturity_level": 2,
       "maturity_score": 46.67,
       "claimed": false
@@ -11878,8 +11878,8 @@
       "name": "visualsitemaps",
       "slug": "visualsitemaps-4c02e1",
       "url": "https://directory.disclose.io/o/visualsitemaps-4c02e1",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "met",
+      "state": "met",
       "maturity_level": 4,
       "maturity_score": 95.0,
       "claimed": false
@@ -11888,8 +11888,8 @@
       "name": "voicespin",
       "slug": "voicespin-cca640",
       "url": "https://directory.disclose.io/o/voicespin-cca640",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "met",
+      "state": "met",
       "maturity_level": 2,
       "maturity_score": 46.67,
       "claimed": false

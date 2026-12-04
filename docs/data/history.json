@@ -2,11 +2,11 @@
   "runs": [
     {
       "date": "2026-12-04",
-      "generated_at": "2026-12-04T15:55:07+00:00",
+      "generated_at": "2026-12-04T17:07:36+00:00",
       "source_mode": "api",
       "count": 1270,
       "scanned": 28164,
-      "failed": 8,
+      "failed": 0,
       "added": [],
       "removed": []
     }
