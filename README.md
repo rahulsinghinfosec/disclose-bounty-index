@@ -86,7 +86,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
-# Full run using the fast API path (~1-2 minutes)
+# Full run using the fast API path (~2-4 minutes)
 python scraper.py --out docs
 
 # Strict page-confirmed set (drop API-only candidates)
