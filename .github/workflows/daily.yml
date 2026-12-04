@@ -69,6 +69,10 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          # Create the Pages site automatically if it is not enabled yet.
+          # This still requires the repo/plan to support GitHub Pages.
+          enablement: true
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
