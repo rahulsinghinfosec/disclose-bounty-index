@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Bug Bounty Programs · disclose.io directory</title>
+<meta name="description" content="Daily-updated list of companies offering a bounty in the disclose.io VDP directory.">
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --panel: #ffffff;
+    --text: #17181c;
+    --muted: #62646c;
+    --line: #e5e5e1;
+    --accent: #0b6b57;
+    --accent-soft: #e6f3ef;
+    --amber: #8a5a00;
+    --amber-soft: #fdf1d8;
+    --red: #a12a2a;
+    --red-soft: #fbe8e8;
+    --radius: 14px;
+    --shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111315;
+      --panel: #191c1f;
+      --text: #f2f3f0;
+      --muted: #a2a6ad;
+      --line: #2b2f33;
+      --accent: #6fd3b8;
+      --accent-soft: #16332c;
+      --amber: #e8bd6a;
+      --amber-soft: #352b16;
+      --red: #ef8d8d;
+      --red-soft: #3a1d1d;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.18);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.55 ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    letter-spacing: -0.006em;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+  header { padding: 44px 0 24px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--muted); font-size: 12px; font-weight: 600;
+    letter-spacing: .09em; text-transform: uppercase;
+  }
+  .eyebrow::before {
+    content: ""; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft);
+  }
+  h1 {
+    margin: 14px 0 8px; font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.06; letter-spacing: -0.035em; font-weight: 700;
+  }
+  .lede { margin: 0; max-width: 680px; color: var(--muted); font-size: 16px; }
+  .lede strong { color: var(--text); font-weight: 600; }
+
+  .stats {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px; margin: 30px 0 18px;
+  }
+  .stat {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 16px 17px; box-shadow: var(--shadow);
+  }
+  .stat .label { color: var(--muted); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+  .stat .value { margin-top: 7px; font-size: 25px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .stat .hint { color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+  .panel {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden;
+  }
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    padding: 14px 16px; border-bottom: 1px solid var(--line);
+  }
+  .search { position: relative; flex: 1 1 280px; }
+  .search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  .search input {
+    width: 100%; padding: 10px 12px 10px 38px; border: 1px solid var(--line);
+    border-radius: 10px; background: var(--bg); color: var(--text); font: inherit;
+  }
+  .search input:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
+  .seg { display: inline-flex; gap: 4px; padding: 4px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); }
+  .seg button {
+    appearance: none; border: 0; background: transparent; color: var(--muted);
+    font: inherit; font-size: 13px; font-weight: 600; padding: 6px 11px;
+    border-radius: 7px; cursor: pointer; white-space: nowrap;
+  }
+  .seg button[aria-pressed="true"] { background: var(--panel); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .count { color: var(--muted); font-size: 13px; white-space: nowrap; }
+
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  thead th {
+    text-align: left; padding: 11px 16px; color: var(--muted);
+    font-size: 11px; text-transform: uppercase; letter-spacing: .07em;
+    border-bottom: 1px solid var(--line); white-space: nowrap;
+  }
+  tbody td { padding: 11px 16px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody tr:hover { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+  .name { font-weight: 600; }
+  .url { display: block; color: var(--muted); font-size: 12px; margin-top: 1px; max-width: 520px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px;
+    border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap;
+    background: var(--accent-soft); color: var(--accent);
+  }
+  .badge.met { background: var(--amber-soft); color: var(--amber); }
+  .badge.api { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+  .badge.stale { background: var(--red-soft); color: var(--red); }
+  .go { font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .empty { padding: 44px 20px; text-align: center; color: var(--muted); }
+
+  .notes { display: grid; gap: 12px; margin: 18px 0 0; }
+  .note {
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 14px 16px; background: var(--panel); box-shadow: var(--shadow);
+    font-size: 14px;
+  }
+  .note.warn { border-color: color-mix(in srgb, var(--red) 35%, var(--line)); background: var(--red-soft); color: var(--text); }
+  .note summary { cursor: pointer; font-weight: 600; }
+  .note ul { margin: 10px 0 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+  .note li { margin: 3px 0; break-inside: avoid; }
+  .note li a { color: inherit; }
+  .muted { color: var(--muted); }
+
+  footer { padding: 28px 0 48px; color: var(--muted); font-size: 13px; }
+  footer p { margin: 5px 0; }
+  kbd {
+    font: inherit; font-size: 11px; padding: 1px 5px; border: 1px solid var(--line);
+    border-bottom-width: 2px; border-radius: 5px; background: var(--panel);
+  }
+  @media (max-width: 980px) {
+    .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 760px) {
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    header { padding-top: 30px; }
+    .note ul { columns: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Daily directory scan</span>
+    <h1>Companies that offer a bounty</h1>
+    <p class="lede">
+      Every program in the <a href="https://directory.disclose.io/" target="_blank" rel="noopener">disclose.io VDP directory</a>
+      is checked once a day. The fast path reads the directory's public JSON:API, then
+      each bounty candidate is verified against its HTML page, where
+      <code>offers_bounty</code> is <strong>inferred</strong> or a met checklist item.
+    </p>
+  </header>
+
+  <section class="stats" aria-label="Summary">
+    <div class="stat">
+      <div class="label">Bounty programs</div>
+      <div class="value" id="stat-total">—</div>
+      <div class="hint">currently listed</div>
+    </div>
+    <div class="stat">
+      <div class="label">Inferred</div>
+      <div class="value" id="stat-inferred">—</div>
+      <div class="hint">title="inferred"</div>
+    </div>
+    <div class="stat">
+      <div class="label">Checklist met</div>
+      <div class="value" id="stat-met">—</div>
+      <div class="hint">mat-item marked met</div>
+    </div>
+    <div class="stat">
+      <div class="label">API only</div>
+      <div class="value" id="stat-api">—</div>
+      <div class="hint">page not confirmed</div>
+    </div>
+    <div class="stat">
+      <div class="label">Pages scanned</div>
+      <div class="value" id="stat-scanned">—</div>
+      <div class="hint" id="stat-updated">latest run</div>
+    </div>
+  </section>
+
+  <div class="notes" id="notes"></div>
+
+  <section class="panel" aria-label="Bounty programs">
+    <div class="toolbar">
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input id="search" type="search" placeholder="Search companies…  (press /)" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="seg" role="group" aria-label="Filter by evidence">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="inferred" aria-pressed="false">Inferred</button>
+        <button type="button" data-filter="met" aria-pressed="false">Met</button>
+        <button type="button" data-filter="api" aria-pressed="false" id="filter-api" hidden>API</button>
+      </div>
+      <span class="count" id="visible-count"></span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Company</th><th scope="col">Evidence</th><th scope="col"><span class="sr-only" style="position:absolute;left:-9999px">Link</span></th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div class="empty" id="empty" hidden>No companies match that search.</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      <a href="data/bounties.csv" download>Download CSV</a> ·
+      <a href="data/bounties.json">JSON</a> ·
+      <a href="data/history.json">History</a> ·
+      <a href="https://directory.disclose.io/" target="_blank" rel="noopener">Source directory</a>
+    </p>
+    <p id="footer-meta">Generated by the daily GitHub Actions workflow.</p>
+  </footer>
+</div>
+
+<script id="payload" type="application/json">__DATA_JSON__</script>
+<script>
+  "use strict";
+  const payload = JSON.parse(document.getElementById("payload").textContent);
+  const programs = Array.isArray(payload.programs) ? payload.programs : [];
+  const rows = document.getElementById("rows");
+  const empty = document.getElementById("empty");
+  const search = document.getElementById("search");
+  const countEl = document.getElementById("visible-count");
+  let filter = "all";
+
+  const fmt = new Intl.NumberFormat("en-US");
+  const dateFmt = new Intl.DateTimeFormat("en-US", {
+    dateStyle: "medium", timeStyle: "short", timeZoneName: "short"
+  });
+
+  document.getElementById("stat-total").textContent = fmt.format(payload.count ?? programs.length);
+  document.getElementById("stat-inferred").textContent = fmt.format(payload.evidence_counts?.inferred ?? 0);
+  document.getElementById("stat-met").textContent = fmt.format(payload.evidence_counts?.met ?? 0);
+  document.getElementById("stat-api").textContent = fmt.format(payload.evidence_counts?.api ?? 0);
+  document.getElementById("stat-scanned").textContent = fmt.format(payload.scanned ?? 0);
+  if (payload.generated_at) {
+    const date = new Date(payload.generated_at);
+    document.getElementById("stat-updated").textContent = dateFmt.format(date);
+    document.getElementById("footer-meta").textContent =
+      "Last run: " + dateFmt.format(date) + " · " + fmt.format(payload.scanned ?? 0) +
+      " pages scanned · " + fmt.format(payload.failed ?? 0) + " fetch failures";
+  }
+
+  function el(tag, attrs, children) {
+    const node = document.createElement(tag);
+    for (const [key, value] of Object.entries(attrs || {})) {
+      if (value === undefined || value === null) continue;
+      if (key === "text") node.textContent = value;
+      else if (key === "class") node.className = value;
+      else node.setAttribute(key, value);
+    }
+    for (const child of children || []) node.appendChild(child);
+    return node;
+  }
+
+  function shortUrl(url) {
+    return String(url || "").replace(/^https?:\/\//, "");
+  }
+
+  function evidenceLabel(evidence) {
+    if (evidence === "inferred") return "Inferred";
+    if (evidence === "met") return "Checklist met";
+    if (evidence === "api") return "Directory API";
+    return evidence || "Listed";
+  }
+
+  const apiCount = payload.evidence_counts?.api ?? 0;
+  if (apiCount) document.getElementById("filter-api").hidden = false;
+
+  function makeRow(program) {
+    const nameCell = el("td", {}, [
+      el("div", { class: "name", text: program.name || "(unnamed)" }),
+      el("span", { class: "url", text: shortUrl(program.url) })
+    ]);
+    const badge = el("span", {
+      class: "badge " + (
+        program.evidence === "met" ? "met" :
+        program.evidence === "api" ? "api" : ""
+      ),
+      text: evidenceLabel(program.evidence)
+    });
+    const evidenceCell = el("td", {}, [badge]);
+    if (program.stale) {
+      evidenceCell.appendChild(document.createTextNode(" "));
+      evidenceCell.appendChild(el("span", { class: "badge stale", text: "Previous run" }));
+    }
+    const linkCell = el("td", {}, [
+      el("a", {
+        class: "go",
+        href: program.url,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        text: "Open ↗"
+      })
+    ]);
+    return el("tr", {}, [nameCell, evidenceCell, linkCell]);
+  }
+
+  function render() {
+    const query = search.value.trim().toLowerCase();
+    const visible = programs.filter(program => {
+      if (filter !== "all" && program.evidence !== filter) return false;
+      if (!query) return true;
+      return String(program.name || "").toLowerCase().includes(query) ||
+             String(program.url || "").toLowerCase().includes(query);
+    });
+
+    const fragment = document.createDocumentFragment();
+    for (const program of visible) fragment.appendChild(makeRow(program));
+    rows.replaceChildren(fragment);
+    empty.hidden = visible.length !== 0;
+    countEl.textContent = fmt.format(visible.length) + " of " + fmt.format(programs.length);
+  }
+
+  document.querySelectorAll(".seg button").forEach(button => {
+    button.addEventListener("click", () => {
+      filter = button.dataset.filter;
+      document.querySelectorAll(".seg button").forEach(other => {
+        other.setAttribute("aria-pressed", String(other === button));
+      });
+      render();
+    });
+  });
+  search.addEventListener("input", render);
+  document.addEventListener("keydown", event => {
+    if (event.key === "/" && document.activeElement !== search) {
+      event.preventDefault();
+      search.focus();
+    }
+    if (event.key === "Escape" && document.activeElement === search) {
+      search.value = "";
+      render();
+      search.blur();
+    }
+  });
+
+  const notes = document.getElementById("notes");
+  if (Array.isArray(payload.added) && payload.added.length) {
+    const list = el("ul", {}, payload.added.map(item =>
+      el("li", {}, [el("a", { href: item.url, target: "_blank", rel: "noopener noreferrer", text: item.name })])
+    ));
+    const details = el("details", { class: "note", open: "" }, [
+      el("summary", { text: "New since the previous run (" + fmt.format(payload.added.length) + ")" }),
+      list
+    ]);
+    notes.appendChild(details);
+  }
+  if (Array.isArray(payload.removed) && payload.removed.length) {
+    const list = el("ul", {}, payload.removed.map(item =>
+      el("li", {}, [el("a", { href: item.url, target: "_blank", rel: "noopener noreferrer", text: item.name })])
+    ));
+    const details = el("details", { class: "note" }, [
+      el("summary", { text: "Removed since the previous run (" + fmt.format(payload.removed.length) + ")" }),
+      list
+    ]);
+    notes.appendChild(details);
+  }
+  if (apiCount || payload.conflicts) {
+    const parts = [];
+    if (payload.conflicts) {
+      parts.push(
+        fmt.format(payload.conflicts) +
+        " API candidate(s) did not show an inferred/met signal on their page"
+      );
+    }
+    if (apiCount) {
+      parts.push(
+        fmt.format(apiCount) +
+        " program(s) are kept with Directory API evidence"
+      );
+    }
+    notes.appendChild(el("div", { class: "note" }, [
+      el("strong", { text: "API cross-check" }),
+      document.createTextNode(": " + parts.join(". ") + ".")
+    ]));
+  }
+  if (payload.failed) {
+    notes.appendChild(el("div", { class: "note warn" }, [
+      el("strong", { text: fmt.format(payload.failed) + " page(s) failed to fetch." }),
+      document.createTextNode(" Known bounties from the previous run were kept where possible; the list may be incomplete.")
+    ]));
+  }
+
+  render();
+</script>
+</body>
+</html>
