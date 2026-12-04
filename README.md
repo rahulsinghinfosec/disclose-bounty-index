@@ -106,6 +106,12 @@ python -m http.server 8000 --directory docs
 # open http://localhost:8000
 ```
 
+Run the parser tests without touching the network:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ### CLI options
 
 | Option | Default | Description |
@@ -195,7 +201,7 @@ Pages deployment still works without it.
 
 ## Runtime and politeness
 
-- API path: 939 API requests + ~1,270 detail checks. Typically **1–2 minutes**.
+- API path: 939 API requests + ~1,270 detail checks. Typically **2–4 minutes**.
 - HTML fallback: ~28,000 requests. At the default concurrency of 6–8, expect
   roughly **15–40 minutes**, depending on the origin.
 - The workflow has a 90-minute timeout and fails visibly if more than 2% of
@@ -211,9 +217,10 @@ frontend does. No credentials or private data are used.
 
 ```text
 .
-├── .github/workflows/daily.yml   # daily scrape + commit + Pages deploy
+├── .github/workflows/daily.yml   # tests + daily scrape + commit + Pages deploy
 ├── scraper.py                    # API fast path, HTML parser, outputs
 ├── templates/index.html          # dashboard template
+├── tests/test_parser.py          # offline parser tests
 ├── requirements.txt
 └── docs/                         # generated output (published to Pages)
     ├── index.html

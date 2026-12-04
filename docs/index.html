@@ -400,7 +400,10 @@
   if (payload.failed) {
     notes.appendChild(el("div", { class: "note warn" }, [
       el("strong", { text: fmt.format(payload.failed) + " page(s) failed to fetch." }),
-      document.createTextNode(" Known bounties from the previous run were kept where possible; the list may be incomplete.")
+      document.createTextNode(
+        " Affected entries keep their API or previous-run evidence; " +
+        "the list itself is still built from the directory index."
+      )
     ]));
   }
 

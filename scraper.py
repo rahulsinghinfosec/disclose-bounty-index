@@ -40,11 +40,11 @@ import re
 import sys
 import threading
 import time
+from collections.abc import Iterable
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Iterable
 from urllib.parse import urlparse
 
 import requests
@@ -336,7 +336,7 @@ def api_page(page: int) -> dict:
     )
     payload = json.loads(text)
     if not isinstance(payload, dict) or not isinstance(payload.get("data"), list):
-        raise RuntimeError(f"unexpected API payload for page {page}")
+        raise TypeError(f"unexpected API payload for page {page}")
     return payload
 
 
@@ -431,8 +431,9 @@ def verify_api_details(
     """Check each API bounty candidate against its HTML page.
 
     Returns (failed urls, conflicting urls, verified count). A conflict means
-    the API says bounty but the HTML page does not. The HTML page is treated as
-    authoritative, matching the documented title="inferred" rule.
+    the API says bounty but the HTML page does not. The HTML result is used for
+    the inferred/met classification; conflicts stay as "api" evidence and are
+    included by default so the list remains complete.
     """
     if not programs:
         return [], [], 0
@@ -465,8 +466,8 @@ def verify_api_details(
                     program.name = name
                 verified += 1
             else:
-                # API says bounty, page does not. Keep it labelled "api" so it
-                # can be included explicitly, but exclude it by default.
+                # API says bounty, page does not. Keep the API verdict and
+                # label it "api" so the strict inferred/met filter can drop it.
                 program.evidence = "api"
                 program.state = "api_only"
                 conflicts.append(program.url)
@@ -694,12 +695,15 @@ def main() -> int:
                 known = {program.slug for program in programs}
                 retained = 0
                 for program in previous:
-                    if program.slug in failed_slugs and program.slug not in known:
-                        if program.evidence in allowed_evidence:
-                            program.stale = True
-                            programs.append(program)
-                            known.add(program.slug)
-                            retained += 1
+                    if (
+                        program.slug in failed_slugs
+                        and program.slug not in known
+                        and program.evidence in allowed_evidence
+                    ):
+                        program.stale = True
+                        programs.append(program)
+                        known.add(program.slug)
+                        retained += 1
                 if retained:
                     print(
                         f"[+] retained {retained} previous entries for "
@@ -765,11 +769,14 @@ def main() -> int:
             known = {program.slug for program in programs}
             retained = 0
             for program in previous:
-                if program.slug in failed_slugs and program.slug not in known:
-                    if program.evidence in allowed_evidence:
-                        program.stale = True
-                        programs.append(program)
-                        retained += 1
+                if (
+                    program.slug in failed_slugs
+                    and program.slug not in known
+                    and program.evidence in allowed_evidence
+                ):
+                    program.stale = True
+                    programs.append(program)
+                    retained += 1
             if retained:
                 print(f"[+] retained {retained} previous entries for failed pages")
 
