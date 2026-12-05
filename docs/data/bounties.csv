@@ -21,8 +21,8 @@ Adobe,https://directory.disclose.io/o/adobe-8c346c,met,met,4,96.67
 Adobe (promocell.com),https://directory.disclose.io/o/adobe-promocell-com-b749af,api,api_only,1,20.0
 advact,https://directory.disclose.io/o/advact-4e648e,inferred,guessed,3,66.1
 Advanced Insights,https://directory.disclose.io/o/advanced-insights-91fc5f,api,api_only,1,20.0
-advidera,https://directory.disclose.io/o/advidera-daa403,met,met,2,46.67
-Advisor,https://directory.disclose.io/o/advisor-0f8742,met,met,3,70.0
+advidera,https://directory.disclose.io/o/advidera-daa403,api,api_only,1,20.0
+Advisor,https://directory.disclose.io/o/advisor-0f8742,api,api_only,2,41.7
 Aevitae,https://directory.disclose.io/o/aevitae-db0b1e,api,api_only,2,41.7
 Affise,https://directory.disclose.io/o/affise-fd6028,api,api_only,1,20.0
 afterpay,https://directory.disclose.io/o/afterpay-f4e887,met,met,2,46.67
@@ -274,7 +274,7 @@ Datadog,https://directory.disclose.io/o/datadog-e31f7e,inferred,guessed,2,44.4
 Datadog (datadoghq.eu),https://directory.disclose.io/o/datadog-datadoghq-eu-bf2815,met,met,2,50.0
 dataiku,https://directory.disclose.io/o/dataiku-d4c9d4,api,api_only,1,20.0
 dd3ah,https://directory.disclose.io/o/dd3ah-1d393b,api,api_only,1,20.0
-de Alliantie,https://directory.disclose.io/o/de-alliantie-4aa0d4,met,met,4,93.33
+de Alliantie,https://directory.disclose.io/o/de-alliantie-4aa0d4,inferred,guessed,3,66.1
 DE BLOCK-IT,https://directory.disclose.io/o/de-block-it-da985a,met,met,4,91.67
 De Nederlandsche Bank,https://directory.disclose.io/o/de-nederlandsche-bank-e6ff42,inferred,guessed,3,67.9
 Decos,https://directory.disclose.io/o/decos-8e6e2c,met,met,4,95.0
@@ -287,7 +287,7 @@ der-bits,https://directory.disclose.io/o/der-bits-38a051,api,api_only,1,20.0
 Deriv,https://directory.disclose.io/o/deriv-1dd8c6,api,api_only,1,20.0
 despegar,https://directory.disclose.io/o/despegar-e4dc1e,met,met,2,48.33
 Deutsche Telekom,https://directory.disclose.io/o/deutsche-telekom-67c80a,met,met,3,71.67
-DevCycleHQ,https://directory.disclose.io/o/devcyclehq-e143d7,met,met,2,51.67
+DevCycleHQ,https://directory.disclose.io/o/devcyclehq-e143d7,api,api_only,2,41.0
 deventer,https://directory.disclose.io/o/deventer-69c22f,met,met,5,113.33
 Devolutions,https://directory.disclose.io/o/devolutions-f87bc9,inferred,guessed,2,44.7
 devuego,https://directory.disclose.io/o/devuego-ec4ef5,api,api_only,1,20.0
@@ -355,7 +355,7 @@ Etsy,https://directory.disclose.io/o/etsy-bbf372,api,api_only,2,40.0
 eve-rave,https://directory.disclose.io/o/eve-rave-ea4784,met,met,2,46.67
 Evolution,https://directory.disclose.io/o/evolution-a3037c,api,api_only,2,41.7
 Evps,https://directory.disclose.io/o/evps-13f251,inferred,guessed,3,67.1
-ewb,https://directory.disclose.io/o/ewb-9059db,met,met,2,46.67
+ewb,https://directory.disclose.io/o/ewb-9059db,api,api_only,1,20.0
 exam,https://directory.disclose.io/o/exam-0ed61f,inferred,guessed,2,41.0
 Excello,https://directory.disclose.io/o/excello-fce42f,api,api_only,3,65.1
 Exness,https://directory.disclose.io/o/exness-7722c2,met,met,4,95.0
@@ -922,7 +922,7 @@ Rensystems,https://directory.disclose.io/o/rensystems-ecd958,met,met,2,48.33
 Reown,https://directory.disclose.io/o/reown-424825,inferred,guessed,3,66.1
 Replicated,https://directory.disclose.io/o/replicated-7da6ac,met,met,4,91.67
 residenthome,https://directory.disclose.io/o/residenthome-0dbf6a,met,met,2,46.67
-Resource,https://directory.disclose.io/o/resource-8b525d,met,met,3,73.33
+Resource,https://directory.disclose.io/o/resource-8b525d,api,api_only,1,20.0
 Resources,https://directory.disclose.io/o/resources-15b799,inferred,guessed,2,45.4
 Responsible-Disclosure-Policy-2641bc03be58802d9c10cceeea675509,https://directory.disclose.io/o/responsible-disclosure-policy-2641bc03be58802d9c10cceeea675509-bb538b,met,met,2,51.67
 Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c,https://directory.disclose.io/o/responsible-disclosure-policy-5f18bb6b86804eaf989c006131778b9c-ab56ab,api,api_only,1,20.0
@@ -1059,7 +1059,7 @@ Surfshark (tablecar92.com),https://directory.disclose.io/o/surfshark-tablecar92-
 Surfshark (uymgg1.com),https://directory.disclose.io/o/surfshark-uymgg1-com-351657,met,met,2,51.67
 Surfshark (windowphone92.com),https://directory.disclose.io/o/surfshark-windowphone92-com-9ce317,api,api_only,1,20.0
 Survicate,https://directory.disclose.io/o/survicate-458707,met,met,2,46.67
-SVB,https://directory.disclose.io/o/svb-5c49ce,met,met,3,70.0
+SVB,https://directory.disclose.io/o/svb-5c49ce,inferred,guessed,2,42.7
 Sveltejs,https://directory.disclose.io/o/sveltejs-6201c2,met,met,2,50.0
 Sweap,https://directory.disclose.io/o/sweap-fca1aa,inferred,guessed,3,66.1
 SWIS,https://directory.disclose.io/o/swis-37087a,inferred,guessed,3,64.4
@@ -1159,7 +1159,7 @@ unkapp,https://directory.disclose.io/o/unkapp-e91fc3,met,met,2,46.67
 Upcoach,https://directory.disclose.io/o/upcoach-b36306,met,met,4,91.67
 Uploadcare,https://directory.disclose.io/o/uploadcare-87aab0,inferred,guessed,2,42.7
 Uploadthing,https://directory.disclose.io/o/uploadthing-7fb0e8,inferred,guessed,2,44.4
-Upsun,https://directory.disclose.io/o/upsun-bcdf95,met,met,3,73.33
+Upsun,https://directory.disclose.io/o/upsun-bcdf95,api,offers_bounty=true,3,73.33
 Usaa,https://directory.disclose.io/o/usaa-0d41b8,inferred,guessed,2,45.4
 Userwerk,https://directory.disclose.io/o/userwerk-fbdcaa,met,met,2,50.0
 uva,https://directory.disclose.io/o/uva-8942f4,met,met,2,46.67
@@ -1194,7 +1194,7 @@ Voyager Systems,https://directory.disclose.io/o/voyager-systems-677828,api,api_o
 VPN Private,https://directory.disclose.io/o/vpn-private-df84ef,met,met,2,50.0
 VPN Speed,https://directory.disclose.io/o/vpn-speed-f95d02,inferred,guessed,2,41.0
 Vrbzo,https://directory.disclose.io/o/vrbzo-7a9a72,api,api_only,1,20.0
-vse (vse.cz),https://directory.disclose.io/o/vse-vse-cz-01871d,met,met,2,46.67
+vse (vse.cz),https://directory.disclose.io/o/vse-vse-cz-01871d,api,api_only,1,20.0
 VTM Groep B.V.,https://directory.disclose.io/o/vtm-groep-b-v-3704b8,met,met,4,91.67
 VulDB,https://directory.disclose.io/o/vuldb-7f277f,api,api_only,1,20.0
 Vuture,https://directory.disclose.io/o/vuture-e62016,api,api_only,4,88.6

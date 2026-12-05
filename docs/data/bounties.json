@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:51:20+00:00",
+  "generated_at": "2026-12-05T12:11:08+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -228,20 +228,20 @@
       "name": "advidera",
       "slug": "advidera-daa403",
       "url": "https://directory.disclose.io/o/advidera-daa403",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
       "name": "Advisor",
       "slug": "advisor-0f8742",
       "url": "https://directory.disclose.io/o/advisor-0f8742",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 70.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 2,
+      "maturity_score": 41.7,
       "claimed": false
     },
     {
@@ -2758,10 +2758,10 @@
       "name": "de Alliantie",
       "slug": "de-alliantie-4aa0d4",
       "url": "https://directory.disclose.io/o/de-alliantie-4aa0d4",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -2888,10 +2888,10 @@
       "name": "DevCycleHQ",
       "slug": "devcyclehq-e143d7",
       "url": "https://directory.disclose.io/o/devcyclehq-e143d7",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 51.67,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -3568,10 +3568,10 @@
       "name": "ewb",
       "slug": "ewb-9059db",
       "url": "https://directory.disclose.io/o/ewb-9059db",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9238,10 +9238,10 @@
       "name": "Resource",
       "slug": "resource-8b525d",
       "url": "https://directory.disclose.io/o/resource-8b525d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 73.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10608,10 +10608,10 @@
       "name": "SVB",
       "slug": "svb-5c49ce",
       "url": "https://directory.disclose.io/o/svb-5c49ce",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 70.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 2,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -11608,8 +11608,8 @@
       "name": "Upsun",
       "slug": "upsun-bcdf95",
       "url": "https://directory.disclose.io/o/upsun-bcdf95",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "offers_bounty=true",
       "maturity_level": 3,
       "maturity_score": 73.33,
       "claimed": false
@@ -11958,10 +11958,10 @@
       "name": "vse (vse.cz)",
       "slug": "vse-vse-cz-01871d",
       "url": "https://directory.disclose.io/o/vse-vse-cz-01871d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
