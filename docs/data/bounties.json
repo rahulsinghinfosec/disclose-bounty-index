@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:11:08+00:00",
+  "generated_at": "2026-12-06T12:09:12+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -1528,10 +1528,10 @@
       "name": "Bumicom Telecommunicatie BV",
       "slug": "bumicom-telecommunicatie-bv-ec8bfa",
       "url": "https://directory.disclose.io/o/bumicom-telecommunicatie-bv-ec8bfa",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 62.7,
       "claimed": false
     },
     {
@@ -1928,10 +1928,10 @@
       "name": "cequrity.org",
       "slug": "cequrity-org-ed6110",
       "url": "https://directory.disclose.io/o/cequrity-org-ed6110",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -2248,10 +2248,10 @@
       "name": "CoderPad",
       "slug": "coderpad-1ae97f",
       "url": "https://directory.disclose.io/o/coderpad-1ae97f",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 53.33,
+      "maturity_score": 47.1,
       "claimed": false
     },
     {
@@ -3498,10 +3498,10 @@
       "name": "Erasmus University Rotterdam",
       "slug": "erasmus-university-rotterdam-f1bc7f",
       "url": "https://directory.disclose.io/o/erasmus-university-rotterdam-f1bc7f",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 70.0,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
@@ -4058,10 +4058,10 @@
       "name": "Floy",
       "slug": "floy-6c9452",
       "url": "https://directory.disclose.io/o/floy-6c9452",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -4658,10 +4658,10 @@
       "name": "globalstar",
       "slug": "globalstar-2123bf",
       "url": "https://directory.disclose.io/o/globalstar-2123bf",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6208,10 +6208,10 @@
       "name": "Kudelski",
       "slug": "kudelski-1b83bd",
       "url": "https://directory.disclose.io/o/kudelski-1b83bd",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 61.7,
       "claimed": false
     },
     {
@@ -9508,10 +9508,10 @@
       "name": "Sandbox",
       "slug": "sandbox-085576",
       "url": "https://directory.disclose.io/o/sandbox-085576",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 43.7,
       "claimed": false
     },
     {
@@ -10218,10 +10218,10 @@
       "name": "sports-reference",
       "slug": "sports-reference-b8525d",
       "url": "https://directory.disclose.io/o/sports-reference-b8525d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11268,10 +11268,10 @@
       "name": "truconversion",
       "slug": "truconversion-a8a5ad",
       "url": "https://directory.disclose.io/o/truconversion-a8a5ad",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11328,10 +11328,10 @@
       "name": "tuv",
       "slug": "tuv-93a6b1",
       "url": "https://directory.disclose.io/o/tuv-93a6b1",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11608,8 +11608,8 @@
       "name": "Upsun",
       "slug": "upsun-bcdf95",
       "url": "https://directory.disclose.io/o/upsun-bcdf95",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "met",
+      "state": "met",
       "maturity_level": 3,
       "maturity_score": 73.33,
       "claimed": false
@@ -11628,10 +11628,10 @@
       "name": "Userwerk",
       "slug": "userwerk-fbdcaa",
       "url": "https://directory.disclose.io/o/userwerk-fbdcaa",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -12558,10 +12558,10 @@
       "name": "zasta.de",
       "slug": "zasta-de-4e2682",
       "url": "https://directory.disclose.io/o/zasta-de-4e2682",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 68.33,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
