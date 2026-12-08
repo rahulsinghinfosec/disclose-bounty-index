@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:45:20+00:00",
+  "generated_at": "2026-12-08T14:40:22+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -358,10 +358,10 @@
       "name": "alaska (uaf.edu)",
       "slug": "alaska-uaf-edu-9b3662",
       "url": "https://directory.disclose.io/o/alaska-uaf-edu-9b3662",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -678,10 +678,10 @@
       "name": "AssoConnect",
       "slug": "assoconnect-8f0726",
       "url": "https://directory.disclose.io/o/assoconnect-8f0726",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -1108,10 +1108,10 @@
       "name": "beycome",
       "slug": "beycome-8416ac",
       "url": "https://directory.disclose.io/o/beycome-8416ac",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 44.4,
       "claimed": false
     },
     {
@@ -2478,10 +2478,10 @@
       "name": "Coop (interdiscount.ch)",
       "slug": "coop-interdiscount-ch-202194",
       "url": "https://directory.disclose.io/o/coop-interdiscount-ch-202194",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 40.0,
       "claimed": false
     },
     {
@@ -3268,10 +3268,10 @@
       "name": "Emovieposter",
       "slug": "emovieposter-646c9a",
       "url": "https://directory.disclose.io/o/emovieposter-646c9a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5068,10 +5068,10 @@
       "name": "hiking-site",
       "slug": "hiking-site-178096",
       "url": "https://directory.disclose.io/o/hiking-site-178096",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6978,10 +6978,10 @@
       "name": "midnightbsd",
       "slug": "midnightbsd-603cac",
       "url": "https://directory.disclose.io/o/midnightbsd-603cac",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7198,10 +7198,10 @@
       "name": "Multiple municipalities in the Netherlands",
       "slug": "multiple-municipalities-in-the-netherlands-adce4f",
       "url": "https://directory.disclose.io/o/multiple-municipalities-in-the-netherlands-adce4f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 5,
-      "maturity_score": 115.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
@@ -7698,10 +7698,10 @@
       "name": "nutcrackers",
       "slug": "nutcrackers-25822b",
       "url": "https://directory.disclose.io/o/nutcrackers-25822b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7838,10 +7838,10 @@
       "name": "onscope",
       "slug": "onscope-73563d",
       "url": "https://directory.disclose.io/o/onscope-73563d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7888,10 +7888,10 @@
       "name": "OpenProject",
       "slug": "openproject-f02301",
       "url": "https://directory.disclose.io/o/openproject-f02301",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 66.9,
       "claimed": false
     },
     {
@@ -9198,10 +9198,10 @@
       "name": "Rensystems",
       "slug": "rensystems-ecd958",
       "url": "https://directory.disclose.io/o/rensystems-ecd958",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9811,7 +9811,7 @@
       "evidence": "inferred",
       "state": "guessed",
       "maturity_level": 4,
-      "maturity_score": 89.6,
+      "maturity_score": 90.6,
       "claimed": false
     },
     {
@@ -10908,10 +10908,10 @@
       "name": "tetzl",
       "slug": "tetzl-50bb72",
       "url": "https://directory.disclose.io/o/tetzl-50bb72",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11150,8 +11150,8 @@
       "url": "https://directory.disclose.io/o/toolsforhumanity-f69831",
       "evidence": "api",
       "state": "api_only",
-      "maturity_level": 3,
-      "maturity_score": 60.0,
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11338,10 +11338,10 @@
       "name": "Tuxis",
       "slug": "tuxis-a38dba",
       "url": "https://directory.disclose.io/o/tuxis-a38dba",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 71.67,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
@@ -11878,10 +11878,10 @@
       "name": "visualsitemaps",
       "slug": "visualsitemaps-4c02e1",
       "url": "https://directory.disclose.io/o/visualsitemaps-4c02e1",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 2,
+      "maturity_score": 41.7,
       "claimed": false
     },
     {
