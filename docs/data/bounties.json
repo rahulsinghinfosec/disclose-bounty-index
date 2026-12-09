@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:40:22+00:00",
+  "generated_at": "2026-12-09T16:58:54+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -1158,10 +1158,10 @@
       "name": "Bird (bird.co)",
       "slug": "bird-bird-co-8b68b6",
       "url": "https://directory.disclose.io/o/bird-bird-co-8b68b6",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 44.4,
       "claimed": false
     },
     {
@@ -2798,10 +2798,10 @@
       "name": "Decos (fixi.nl)",
       "slug": "decos-fixi-nl-3d43c5",
       "url": "https://directory.disclose.io/o/decos-fixi-nl-3d43c5",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3488,10 +3488,10 @@
       "name": "equipmentradar",
       "slug": "equipmentradar-183257",
       "url": "https://directory.disclose.io/o/equipmentradar-183257",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3948,10 +3948,10 @@
       "name": "flexcom (decisioni.de)",
       "slug": "flexcom-decisioni-de-c9070b",
       "url": "https://directory.disclose.io/o/flexcom-decisioni-de-c9070b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5498,10 +5498,10 @@
       "name": "InterNACHI",
       "slug": "internachi-13d9db",
       "url": "https://directory.disclose.io/o/internachi-13d9db",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 44.4,
       "claimed": false
     },
     {
@@ -6278,10 +6278,10 @@
       "name": "lancaster.ac",
       "slug": "lancaster-ac-7f863d",
       "url": "https://directory.disclose.io/o/lancaster-ac-7f863d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6488,10 +6488,10 @@
       "name": "linqhost",
       "slug": "linqhost-3e3c23",
       "url": "https://directory.disclose.io/o/linqhost-3e3c23",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6698,10 +6698,10 @@
       "name": "magicduel",
       "slug": "magicduel-55ecca",
       "url": "https://directory.disclose.io/o/magicduel-55ecca",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6778,10 +6778,10 @@
       "name": "ManoMano",
       "slug": "manomano-10646f",
       "url": "https://directory.disclose.io/o/manomano-10646f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8268,10 +8268,10 @@
       "name": "Ping.gg",
       "slug": "ping-gg-05b67d",
       "url": "https://directory.disclose.io/o/ping-gg-05b67d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 66.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 2,
+      "maturity_score": 41.7,
       "claimed": false
     },
     {
@@ -8948,10 +8948,10 @@
       "name": "Qualcomm",
       "slug": "qualcomm-8582a8",
       "url": "https://directory.disclose.io/o/qualcomm-8582a8",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -9098,10 +9098,10 @@
       "name": "real-digital",
       "slug": "real-digital-aa4f35",
       "url": "https://directory.disclose.io/o/real-digital-aa4f35",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9378,10 +9378,10 @@
       "name": "Risc0",
       "slug": "risc0-c4ca1f",
       "url": "https://directory.disclose.io/o/risc0-c4ca1f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11428,10 +11428,10 @@
       "name": "Ucdb",
       "slug": "ucdb-89d9e6",
       "url": "https://directory.disclose.io/o/ucdb-89d9e6",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11458,10 +11458,10 @@
       "name": "Ukraine.com",
       "slug": "ukraine-com-9d23b2",
       "url": "https://directory.disclose.io/o/ukraine-com-9d23b2",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11518,10 +11518,10 @@
       "name": "uni-marburg",
       "slug": "uni-marburg-8dac32",
       "url": "https://directory.disclose.io/o/uni-marburg-8dac32",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11718,10 +11718,10 @@
       "name": "Vdp.nibegroup",
       "slug": "vdp-nibegroup-668e5a",
       "url": "https://directory.disclose.io/o/vdp-nibegroup-668e5a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -12518,10 +12518,10 @@
       "name": "Youngcapital",
       "slug": "youngcapital-8802e3",
       "url": "https://directory.disclose.io/o/youngcapital-8802e3",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 63.4,
       "claimed": false
     },
     {
