@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:58:54+00:00",
+  "generated_at": "2026-12-10T18:30:27+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -108,10 +108,10 @@
       "name": "aboutyou",
       "slug": "aboutyou-122099",
       "url": "https://directory.disclose.io/o/aboutyou-122099",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -2068,10 +2068,10 @@
       "name": "cirosec",
       "slug": "cirosec-cf0cf6",
       "url": "https://directory.disclose.io/o/cirosec-cf0cf6",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -3638,10 +3638,10 @@
       "name": "f1technical",
       "slug": "f1technical-24a9c3",
       "url": "https://directory.disclose.io/o/f1technical-24a9c3",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6888,10 +6888,10 @@
       "name": "Meetingwizard B.V.",
       "slug": "meetingwizard-b-v-1aeb71",
       "url": "https://directory.disclose.io/o/meetingwizard-b-v-1aeb71",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 90.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -7098,10 +7098,10 @@
       "name": "monerodice",
       "slug": "monerodice-bc7541",
       "url": "https://directory.disclose.io/o/monerodice-bc7541",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7388,10 +7388,10 @@
       "name": "Neon",
       "slug": "neon-2309a8",
       "url": "https://directory.disclose.io/o/neon-2309a8",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7428,10 +7428,10 @@
       "name": "netlandish",
       "slug": "netlandish-5c8704",
       "url": "https://directory.disclose.io/o/netlandish-5c8704",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8398,10 +8398,10 @@
       "name": "Plex",
       "slug": "plex-644d8e",
       "url": "https://directory.disclose.io/o/plex-644d8e",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
@@ -8438,10 +8438,10 @@
       "name": "polycon",
       "slug": "polycon-0a146e",
       "url": "https://directory.disclose.io/o/polycon-0a146e",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9228,10 +9228,10 @@
       "name": "residenthome",
       "slug": "residenthome-0dbf6a",
       "url": "https://directory.disclose.io/o/residenthome-0dbf6a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9698,10 +9698,10 @@
       "name": "Security.verdigado",
       "slug": "security-verdigado-7356b4",
       "url": "https://directory.disclose.io/o/security-verdigado-7356b4",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 51.67,
+      "maturity_score": 45.4,
       "claimed": false
     },
     {
@@ -10118,10 +10118,10 @@
       "name": "Sol1",
       "slug": "sol1-fc1989",
       "url": "https://directory.disclose.io/o/sol1-fc1989",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 73.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 4,
+      "maturity_score": 91.3,
       "claimed": false
     },
     {
@@ -11568,10 +11568,10 @@
       "name": "unkapp",
       "slug": "unkapp-e91fc3",
       "url": "https://directory.disclose.io/o/unkapp-e91fc3",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -12568,10 +12568,10 @@
       "name": "zbdpay",
       "slug": "zbdpay-3f96e1",
       "url": "https://directory.disclose.io/o/zbdpay-3f96e1",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
