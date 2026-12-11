@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:30:27+00:00",
+  "generated_at": "2026-12-11T19:48:28+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -338,10 +338,10 @@
       "name": "Airvpn",
       "slug": "airvpn-661c7b",
       "url": "https://directory.disclose.io/o/airvpn-661c7b",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 51.67,
+      "maturity_score": 45.4,
       "claimed": false
     },
     {
@@ -728,10 +728,10 @@
       "name": "Attensi",
       "slug": "attensi-2ed6d0",
       "url": "https://directory.disclose.io/o/attensi-2ed6d0",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 75.0,
+      "maturity_score": 65.4,
       "claimed": false
     },
     {
@@ -1688,10 +1688,10 @@
       "name": "carma.com",
       "slug": "carma-com-ca2703",
       "url": "https://directory.disclose.io/o/carma-com-ca2703",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -1968,10 +1968,10 @@
       "name": "Ceznet",
       "slug": "ceznet-a54fda",
       "url": "https://directory.disclose.io/o/ceznet-a54fda",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -2298,10 +2298,10 @@
       "name": "Collaborative Drug Discovery",
       "slug": "collaborative-drug-discovery-15d1dc",
       "url": "https://directory.disclose.io/o/collaborative-drug-discovery-15d1dc",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3008,10 +3008,10 @@
       "name": "Document (co.uk)",
       "slug": "document-co-uk-273ecd",
       "url": "https://directory.disclose.io/o/document-co-uk-273ecd",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 43.7,
       "claimed": false
     },
     {
@@ -3038,10 +3038,10 @@
       "name": "domainmod",
       "slug": "domainmod-ca9a98",
       "url": "https://directory.disclose.io/o/domainmod-ca9a98",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3988,10 +3988,10 @@
       "name": "flexcom (laspirit.de)",
       "slug": "flexcom-laspirit-de-f3f787",
       "url": "https://directory.disclose.io/o/flexcom-laspirit-de-f3f787",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -4888,10 +4888,10 @@
       "name": "Gunmemorial",
       "slug": "gunmemorial-b0fa2b",
       "url": "https://directory.disclose.io/o/gunmemorial-b0fa2b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5598,10 +5598,10 @@
       "name": "Ivengi",
       "slug": "ivengi-965cf7",
       "url": "https://directory.disclose.io/o/ivengi-965cf7",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 70.0,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -6078,10 +6078,10 @@
       "name": "Kodadot",
       "slug": "kodadot-421a8b",
       "url": "https://directory.disclose.io/o/kodadot-421a8b",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -6658,10 +6658,10 @@
       "name": "luno.com",
       "slug": "luno-com-b2dd17",
       "url": "https://directory.disclose.io/o/luno-com-b2dd17",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 4,
+      "maturity_score": 92.3,
       "claimed": false
     },
     {
@@ -6988,10 +6988,10 @@
       "name": "Mijnpartnergroep",
       "slug": "mijnpartnergroep-84cd7d",
       "url": "https://directory.disclose.io/o/mijnpartnergroep-84cd7d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 71.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 2,
+      "maturity_score": 46.1,
       "claimed": false
     },
     {
@@ -8458,10 +8458,10 @@
       "name": "pomino",
       "slug": "pomino-d0107b",
       "url": "https://directory.disclose.io/o/pomino-d0107b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9218,10 +9218,10 @@
       "name": "Replicated",
       "slug": "replicated-7da6ac",
       "url": "https://directory.disclose.io/o/replicated-7da6ac",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 62.7,
       "claimed": false
     },
     {
@@ -10358,10 +10358,10 @@
       "name": "Stratech",
       "slug": "stratech-216775",
       "url": "https://directory.disclose.io/o/stratech-216775",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 90.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
