@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:48:28+00:00",
+  "generated_at": "2026-12-12T18:30:23+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -628,10 +628,10 @@
       "name": "As202022",
       "slug": "as202022-d22658",
       "url": "https://directory.disclose.io/o/as202022-d22658",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -1888,10 +1888,10 @@
       "name": "cequrity.eu",
       "slug": "cequrity-eu-12cfd9",
       "url": "https://directory.disclose.io/o/cequrity-eu-12cfd9",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 65.4,
       "claimed": false
     },
     {
@@ -2668,10 +2668,10 @@
       "name": "cusg",
       "slug": "cusg-4b0a49",
       "url": "https://directory.disclose.io/o/cusg-4b0a49",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3938,10 +3938,10 @@
       "name": "flexcom",
       "slug": "flexcom-f5acea",
       "url": "https://directory.disclose.io/o/flexcom-f5acea",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3998,10 +3998,10 @@
       "name": "flexcom (libravita.de)",
       "slug": "flexcom-libravita-de-e6a7ba",
       "url": "https://directory.disclose.io/o/flexcom-libravita-de-e6a7ba",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -4598,10 +4598,10 @@
       "name": "glami",
       "slug": "glami-406f0d",
       "url": "https://directory.disclose.io/o/glami-406f0d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -4648,10 +4648,10 @@
       "name": "globalsign",
       "slug": "globalsign-6880c6",
       "url": "https://directory.disclose.io/o/globalsign-6880c6",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7598,10 +7598,10 @@
       "name": "nota",
       "slug": "nota-23888a",
       "url": "https://directory.disclose.io/o/nota-23888a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9078,10 +9078,10 @@
       "name": "rcconsulting",
       "slug": "rcconsulting-0df0a2",
       "url": "https://directory.disclose.io/o/rcconsulting-0df0a2",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9308,10 +9308,10 @@
       "name": "RID Utrecht",
       "slug": "rid-utrecht-2d0c5e",
       "url": "https://directory.disclose.io/o/rid-utrecht-2d0c5e",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 70.0,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
@@ -10758,10 +10758,10 @@
       "name": "Tapfiliate",
       "slug": "tapfiliate-229a07",
       "url": "https://directory.disclose.io/o/tapfiliate-229a07",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
