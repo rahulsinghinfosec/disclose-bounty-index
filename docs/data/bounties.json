@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:30:23+00:00",
+  "generated_at": "2026-12-13T18:00:26+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -438,10 +438,10 @@
       "name": "Ampcode",
       "slug": "ampcode-fa0e40",
       "url": "https://directory.disclose.io/o/ampcode-fa0e40",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 5,
-      "maturity_score": 115.0,
+      "maturity_score": 100.0,
       "claimed": false
     },
     {
@@ -918,10 +918,10 @@
       "name": "Baloise",
       "slug": "baloise-db9537",
       "url": "https://directory.disclose.io/o/baloise-db9537",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5658,10 +5658,10 @@
       "name": "jedit",
       "slug": "jedit-b3e9e3",
       "url": "https://directory.disclose.io/o/jedit-b3e9e3",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5968,10 +5968,10 @@
       "name": "Kinetiq",
       "slug": "kinetiq-1be26d",
       "url": "https://directory.disclose.io/o/kinetiq-1be26d",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 4,
-      "maturity_score": 93.33,
+      "maturity_score": 89.6,
       "claimed": false
     },
     {
@@ -6248,10 +6248,10 @@
       "name": "lahaus",
       "slug": "lahaus-f598cb",
       "url": "https://directory.disclose.io/o/lahaus-f598cb",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7628,10 +7628,10 @@
       "name": "ns-x.cc",
       "slug": "ns-x-cc-c0431a",
       "url": "https://directory.disclose.io/o/ns-x-cc-c0431a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 63.7,
       "claimed": false
     },
     {
@@ -7808,10 +7808,10 @@
       "name": "oneofftech",
       "slug": "oneofftech-fa4413",
       "url": "https://directory.disclose.io/o/oneofftech-fa4413",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9108,10 +9108,10 @@
       "name": "Really Simple Security",
       "slug": "really-simple-security-9ae479",
       "url": "https://directory.disclose.io/o/really-simple-security-9ae479",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
@@ -9678,8 +9678,8 @@
       "name": "Security.cake",
       "slug": "security-cake-ea0bde",
       "url": "https://directory.disclose.io/o/security-cake-ea0bde",
-      "evidence": "inferred",
-      "state": "guessed",
+      "evidence": "api",
+      "state": "offers_bounty=true",
       "maturity_level": 2,
       "maturity_score": 45.4,
       "claimed": false
@@ -10898,10 +10898,10 @@
       "name": "testmy",
       "slug": "testmy-9934af",
       "url": "https://directory.disclose.io/o/testmy-9934af",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11508,10 +11508,10 @@
       "name": "unchain",
       "slug": "unchain-5e9939",
       "url": "https://directory.disclose.io/o/unchain-5e9939",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
