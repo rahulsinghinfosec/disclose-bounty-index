@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:00:26+00:00",
+  "generated_at": "2026-12-14T19:33:36+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -3438,10 +3438,10 @@
       "name": "English.ncsc",
       "slug": "english-ncsc-41ca45",
       "url": "https://directory.disclose.io/o/english-ncsc-41ca45",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 53.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7938,10 +7938,10 @@
       "name": "osl",
       "slug": "osl-05215c",
       "url": "https://directory.disclose.io/o/osl-05215c",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -9678,8 +9678,8 @@
       "name": "Security.cake",
       "slug": "security-cake-ea0bde",
       "url": "https://directory.disclose.io/o/security-cake-ea0bde",
-      "evidence": "api",
-      "state": "offers_bounty=true",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
       "maturity_score": 45.4,
       "claimed": false
@@ -12208,10 +12208,10 @@
       "name": "WeRoad",
       "slug": "weroad-785dac",
       "url": "https://directory.disclose.io/o/weroad-785dac",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 3,
-      "maturity_score": 68.33,
+      "maturity_score": 61.7,
       "claimed": false
     },
     {
@@ -12238,10 +12238,10 @@
       "name": "Whereby",
       "slug": "whereby-361982",
       "url": "https://directory.disclose.io/o/whereby-361982",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 75.0,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {

@@ -342,7 +342,7 @@ Engagements (glean.com),https://directory.disclose.io/o/engagements-glean-com-02
 Engagements (hemi.xyz),https://directory.disclose.io/o/engagements-hemi-xyz-cf58c1,inferred,guessed,4,92.3
 Engagements (myfitnesspal.com),https://directory.disclose.io/o/engagements-myfitnesspal-com-4fab5d,api,api_only,1,20.0
 Engagements (payout-surge.live),https://directory.disclose.io/o/engagements-payout-surge-live-b95340,met,met,4,93.33
-English.ncsc,https://directory.disclose.io/o/english-ncsc-41ca45,met,met,2,53.33
+English.ncsc,https://directory.disclose.io/o/english-ncsc-41ca45,api,api_only,1,20.0
 Enjin,https://directory.disclose.io/o/enjin-7c11ca,api,api_only,1,20.0
 Enovation Group,https://directory.disclose.io/o/enovation-group-4a8b96,inferred,guessed,3,65.4
 enum GmbH,https://directory.disclose.io/o/enum-gmbh-65e8d8,met,met,4,91.67
@@ -792,7 +792,7 @@ opensay,https://directory.disclose.io/o/opensay-1ec920,api,api_only,1,20.0
 Opensea,https://directory.disclose.io/o/opensea-356845,api,api_only,3,60.0
 orange (loi1901.com),https://directory.disclose.io/o/orange-loi1901-com-092d24,api,api_only,1,20.0
 Ory,https://directory.disclose.io/o/ory-2e5d73,inferred,guessed,3,67.1
-osl,https://directory.disclose.io/o/osl-05215c,met,met,2,48.33
+osl,https://directory.disclose.io/o/osl-05215c,inferred,guessed,2,41.0
 Outbrain,https://directory.disclose.io/o/outbrain-6f20d1,met,met,3,71.67
 outokumpu,https://directory.disclose.io/o/outokumpu-4f1bd3,met,met,2,46.67
 ownCloud,https://directory.disclose.io/o/owncloud-5ba091,inferred,guessed,3,66.1
@@ -966,7 +966,7 @@ Secure.actblue,https://directory.disclose.io/o/secure-actblue-2e8560,api,api_onl
 Securiti,https://directory.disclose.io/o/securiti-af7570,met,met,2,48.33
 Security,https://directory.disclose.io/o/security-47f7c9,met,met,4,93.33
 Security.123formbuilder,https://directory.disclose.io/o/security-123formbuilder-1bb6f3,met,met,3,73.33
-Security.cake,https://directory.disclose.io/o/security-cake-ea0bde,api,offers_bounty=true,2,45.4
+Security.cake,https://directory.disclose.io/o/security-cake-ea0bde,inferred,guessed,2,45.4
 Security.tuerantuer,https://directory.disclose.io/o/security-tuerantuer-3dc025,met,met,2,51.67
 Security.verdigado,https://directory.disclose.io/o/security-verdigado-7356b4,inferred,guessed,2,45.4
 Security.zivver,https://directory.disclose.io/o/security-zivver-6366b6,api,api_only,3,66.9
@@ -1219,10 +1219,10 @@ webwolf,https://directory.disclose.io/o/webwolf-446831,met,met,2,46.67
 weddywood,https://directory.disclose.io/o/weddywood-051802,api,api_only,1,20.0
 Wefact,https://directory.disclose.io/o/wefact-85e7a4,inferred,guessed,3,63.7
 Werktools,https://directory.disclose.io/o/werktools-e55905,met,met,3,73.33
-WeRoad,https://directory.disclose.io/o/weroad-785dac,met,met,3,68.33
+WeRoad,https://directory.disclose.io/o/weroad-785dac,api,api_only,3,61.7
 West Maas en Waal,https://directory.disclose.io/o/west-maas-en-waal-12c0d3,inferred,guessed,3,64.4
 Whatbox,https://directory.disclose.io/o/whatbox-e82a7e,met,met,5,116.67
-Whereby,https://directory.disclose.io/o/whereby-361982,met,met,3,75.0
+Whereby,https://directory.disclose.io/o/whereby-361982,inferred,guessed,3,67.1
 whkt,https://directory.disclose.io/o/whkt-d1182a,api,api_only,1,20.0
 wiels,https://directory.disclose.io/o/wiels-b107e8,api,api_only,1,20.0
 Wigo4it,https://directory.disclose.io/o/wigo4it-01b385,met,met,4,91.67
