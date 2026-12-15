@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:33:36+00:00",
+  "generated_at": "2026-12-15T23:24:12+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -658,10 +658,10 @@
       "name": "asldeafined",
       "slug": "asldeafined-504a1d",
       "url": "https://directory.disclose.io/o/asldeafined-504a1d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -958,10 +958,10 @@
       "name": "Base27",
       "slug": "base27-7e6c5e",
       "url": "https://directory.disclose.io/o/base27-7e6c5e",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -1118,10 +1118,10 @@
       "name": "bigspark",
       "slug": "bigspark-3ec1b7",
       "url": "https://directory.disclose.io/o/bigspark-3ec1b7",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -2138,10 +2138,10 @@
       "name": "ClearEvent",
       "slug": "clearevent-0e8637",
       "url": "https://directory.disclose.io/o/clearevent-0e8637",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -4398,10 +4398,10 @@
       "name": "Gemeente Oude IJsselstreek",
       "slug": "gemeente-oude-ijsselstreek-44ef06",
       "url": "https://directory.disclose.io/o/gemeente-oude-ijsselstreek-44ef06",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 73.33,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
@@ -4548,10 +4548,10 @@
       "name": "Gifty",
       "slug": "gifty-76076b",
       "url": "https://directory.disclose.io/o/gifty-76076b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
@@ -5088,10 +5088,10 @@
       "name": "hl-film",
       "slug": "hl-film-a8f116",
       "url": "https://directory.disclose.io/o/hl-film-a8f116",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5358,8 +5358,8 @@
       "name": "InfinityFree",
       "slug": "infinityfree-fbe43c",
       "url": "https://directory.disclose.io/o/infinityfree-fbe43c",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "offers_bounty=true",
       "maturity_level": 4,
       "maturity_score": 91.67,
       "claimed": false
@@ -5608,10 +5608,10 @@
       "name": "iwoca",
       "slug": "iwoca-16cffb",
       "url": "https://directory.disclose.io/o/iwoca-16cffb",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -6258,10 +6258,10 @@
       "name": "Lain.la",
       "slug": "lain-la-8e5e46",
       "url": "https://directory.disclose.io/o/lain-la-8e5e46",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -6438,10 +6438,10 @@
       "name": "lifullconnect",
       "slug": "lifullconnect-554f26",
       "url": "https://directory.disclose.io/o/lifullconnect-554f26",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7948,10 +7948,10 @@
       "name": "Outbrain",
       "slug": "outbrain-6f20d1",
       "url": "https://directory.disclose.io/o/outbrain-6f20d1",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 71.67,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -10388,10 +10388,10 @@
       "name": "stroeermediabrands",
       "slug": "stroeermediabrands-d2db1b",
       "url": "https://directory.disclose.io/o/stroeermediabrands-d2db1b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10928,10 +10928,10 @@
       "name": "Thalex",
       "slug": "thalex-89965d",
       "url": "https://directory.disclose.io/o/thalex-89965d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 70.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 4,
+      "maturity_score": 89.6,
       "claimed": false
     },
     {
