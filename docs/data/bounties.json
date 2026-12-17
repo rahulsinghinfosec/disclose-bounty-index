@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:36:32+00:00",
+  "generated_at": "2026-12-17T10:03:05+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -378,10 +378,10 @@
       "name": "Alfassist",
       "slug": "alfassist-b2451c",
       "url": "https://directory.disclose.io/o/alfassist-b2451c",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 63.7,
       "claimed": false
     },
     {
@@ -588,10 +588,10 @@
       "name": "arbgae42g",
       "slug": "arbgae42g-dc512b",
       "url": "https://directory.disclose.io/o/arbgae42g-dc512b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -1788,10 +1788,10 @@
       "name": "ceqsy.cc",
       "slug": "ceqsy-cc-e107d1",
       "url": "https://directory.disclose.io/o/ceqsy-cc-e107d1",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 70.0,
+      "maturity_score": 63.7,
       "claimed": false
     },
     {
@@ -4628,10 +4628,10 @@
       "name": "Global Fashion Group",
       "slug": "global-fashion-group-83148a",
       "url": "https://directory.disclose.io/o/global-fashion-group-83148a",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 4,
-      "maturity_score": 93.33,
+      "maturity_score": 91.3,
       "claimed": false
     },
     {
@@ -6308,10 +6308,10 @@
       "name": "leafly",
       "slug": "leafly-9599f5",
       "url": "https://directory.disclose.io/o/leafly-9599f5",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7218,10 +7218,10 @@
       "name": "museum-digital",
       "slug": "museum-digital-75ee2f",
       "url": "https://directory.disclose.io/o/museum-digital-75ee2f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7678,10 +7678,10 @@
       "name": "Numerai",
       "slug": "numerai-4be172",
       "url": "https://directory.disclose.io/o/numerai-4be172",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -8468,10 +8468,10 @@
       "name": "posao",
       "slug": "posao-a67874",
       "url": "https://directory.disclose.io/o/posao-a67874",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10618,10 +10618,10 @@
       "name": "Sveltejs",
       "slug": "sveltejs-6201c2",
       "url": "https://directory.disclose.io/o/sveltejs-6201c2",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 41.7,
       "claimed": false
     },
     {
