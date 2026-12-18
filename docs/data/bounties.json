@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:03:05+00:00",
+  "generated_at": "2026-12-18T09:49:32+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -3608,10 +3608,10 @@
       "name": "Exonet",
       "slug": "exonet-d28947",
       "url": "https://directory.disclose.io/o/exonet-d28947",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
@@ -3888,10 +3888,10 @@
       "name": "Firstup, Inc.",
       "slug": "firstup-inc-377b39",
       "url": "https://directory.disclose.io/o/firstup-inc-377b39",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 46.1,
       "claimed": false
     },
     {
@@ -4128,10 +4128,10 @@
       "name": "fortmesa",
       "slug": "fortmesa-e6cac8",
       "url": "https://directory.disclose.io/o/fortmesa-e6cac8",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -4388,10 +4388,10 @@
       "name": "Gemeente Moerdijk",
       "slug": "gemeente-moerdijk-49434b",
       "url": "https://directory.disclose.io/o/gemeente-moerdijk-49434b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 5,
-      "maturity_score": 116.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
@@ -6048,10 +6048,10 @@
       "name": "KNIME",
       "slug": "knime-b73b53",
       "url": "https://directory.disclose.io/o/knime-b73b53",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 40.0,
       "claimed": false
     },
     {
@@ -7818,10 +7818,10 @@
       "name": "onlineidentity",
       "slug": "onlineidentity-3ff01c",
       "url": "https://directory.disclose.io/o/onlineidentity-3ff01c",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8098,20 +8098,20 @@
       "name": "Paypal",
       "slug": "paypal-c11968",
       "url": "https://directory.disclose.io/o/paypal-c11968",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
       "name": "payr.org",
       "slug": "payr-org-4a1d53",
       "url": "https://directory.disclose.io/o/payr-org-4a1d53",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9898,10 +9898,10 @@
       "name": "sighmon",
       "slug": "sighmon-f7bdd8",
       "url": "https://directory.disclose.io/o/sighmon-f7bdd8",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 41.7,
       "claimed": false
     },
     {
@@ -11298,10 +11298,10 @@
       "name": "tu-chemnitz",
       "slug": "tu-chemnitz-96fc72",
       "url": "https://directory.disclose.io/o/tu-chemnitz-96fc72",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {

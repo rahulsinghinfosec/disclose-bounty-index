@@ -359,7 +359,7 @@ ewb,https://directory.disclose.io/o/ewb-9059db,api,api_only,1,20.0
 exam,https://directory.disclose.io/o/exam-0ed61f,inferred,guessed,2,41.0
 Excello,https://directory.disclose.io/o/excello-fce42f,api,api_only,3,65.1
 Exness,https://directory.disclose.io/o/exness-7722c2,met,met,4,95.0
-Exonet,https://directory.disclose.io/o/exonet-d28947,met,met,4,93.33
+Exonet,https://directory.disclose.io/o/exonet-d28947,inferred,guessed,3,67.1
 expressvpn,https://directory.disclose.io/o/expressvpn-3dcb1c,api,api_only,2,40.0
 f-secure,https://directory.disclose.io/o/f-secure-ad4d5e,met,met,2,46.67
 f1technical,https://directory.disclose.io/o/f1technical-24a9c3,api,api_only,1,20.0
@@ -387,7 +387,7 @@ Fintual,https://directory.disclose.io/o/fintual-25d8b7,met,met,4,93.33
 Firecore,https://directory.disclose.io/o/firecore-b18d38,inferred,guessed,2,42.7
 Firo,https://directory.disclose.io/o/firo-7c9bfa,met,met,2,50.0
 First,https://directory.disclose.io/o/first-599eba,met,met,2,46.67
-"Firstup, Inc.",https://directory.disclose.io/o/firstup-inc-377b39,met,met,2,50.0
+"Firstup, Inc.",https://directory.disclose.io/o/firstup-inc-377b39,inferred,guessed,2,46.1
 fislerdata,https://directory.disclose.io/o/fislerdata-65ea97,api,api_only,1,20.0
 fitbit,https://directory.disclose.io/o/fitbit-da69d0,api,api_only,1,20.0
 Fiuu,https://directory.disclose.io/o/fiuu-e43fda,met,met,2,48.33
@@ -411,7 +411,7 @@ FLXS INDUSTRIES LIMITED,https://directory.disclose.io/o/flxs-industries-limited-
 Focusdigital,https://directory.disclose.io/o/focusdigital-0f4fc1,inferred,guessed,3,62.7
 Followersya,https://directory.disclose.io/o/followersya-8f53ec,met,met,2,50.0
 fordtransit,https://directory.disclose.io/o/fordtransit-e3e8c5,api,api_only,3,65.1
-fortmesa,https://directory.disclose.io/o/fortmesa-e6cac8,met,met,2,46.67
+fortmesa,https://directory.disclose.io/o/fortmesa-e6cac8,api,api_only,1,20.0
 Forwardemail,https://directory.disclose.io/o/forwardemail-bde427,met,met,2,46.67
 found,https://directory.disclose.io/o/found-4b4942,met,met,2,46.67
 Fourthwall,https://directory.disclose.io/o/fourthwall-47d50a,inferred,guessed,3,68.1
@@ -437,7 +437,7 @@ Gemeente Doesburg,https://directory.disclose.io/o/gemeente-doesburg-321794,api,a
 Gemeente Doetinchem,https://directory.disclose.io/o/gemeente-doetinchem-98b016,met,met,3,71.67
 Gemeente Ede,https://directory.disclose.io/o/gemeente-ede-2a44f5,inferred,guessed,3,64.4
 Gemeente Goeree-Overflakkee,https://directory.disclose.io/o/gemeente-goeree-overflakkee-5f3be3,inferred,guessed,3,66.1
-Gemeente Moerdijk,https://directory.disclose.io/o/gemeente-moerdijk-49434b,met,met,5,116.67
+Gemeente Moerdijk,https://directory.disclose.io/o/gemeente-moerdijk-49434b,api,api_only,3,67.9
 Gemeente Oude IJsselstreek,https://directory.disclose.io/o/gemeente-oude-ijsselstreek-44ef06,inferred,guessed,3,68.9
 Gemeente Rhenen,https://directory.disclose.io/o/gemeente-rhenen-63749d,inferred,guessed,3,67.9
 Gemeente Rijswijk,https://directory.disclose.io/o/gemeente-rijswijk-fef847,met,met,4,91.67
@@ -603,7 +603,7 @@ KittyCAD,https://directory.disclose.io/o/kittycad-5aa6ae,inferred,guessed,5,100.
 Kiwi.com,https://directory.disclose.io/o/kiwi-com-cdb45f,met,met,2,46.67
 Klei Entertainment,https://directory.disclose.io/o/klei-entertainment-fa67a6,inferred,guessed,3,66.1
 KNAPP AG,https://directory.disclose.io/o/knapp-ag-c23c01,inferred,guessed,3,66.1
-KNIME,https://directory.disclose.io/o/knime-b73b53,met,met,2,48.33
+KNIME,https://directory.disclose.io/o/knime-b73b53,api,api_only,2,40.0
 Knowbe4,https://directory.disclose.io/o/knowbe4-18bfe5,met,met,2,46.67
 kobi5,https://directory.disclose.io/o/kobi5-e09ecf,met,met,2,46.67
 Kodadot,https://directory.disclose.io/o/kodadot-421a8b,inferred,guessed,2,41.0
@@ -780,7 +780,7 @@ Omroep MAX,https://directory.disclose.io/o/omroep-max-84b01e,api,api_only,3,66.1
 one2net,https://directory.disclose.io/o/one2net-c3346b,met,met,2,46.67
 Onedoc,https://directory.disclose.io/o/onedoc-44bf6c,api,api_only,1,20.0
 oneofftech,https://directory.disclose.io/o/oneofftech-fa4413,api,api_only,1,20.0
-onlineidentity,https://directory.disclose.io/o/onlineidentity-3ff01c,met,met,2,46.67
+onlineidentity,https://directory.disclose.io/o/onlineidentity-3ff01c,api,api_only,1,20.0
 onlinetri,https://directory.disclose.io/o/onlinetri-071559,api,api_only,1,20.0
 onscope,https://directory.disclose.io/o/onscope-73563d,api,api_only,1,20.0
 OpenCage,https://directory.disclose.io/o/opencage-08ae4b,inferred,guessed,2,45.4
@@ -808,8 +808,8 @@ Particle,https://directory.disclose.io/o/particle-3905bb,met,met,4,93.33
 Patchstack,https://directory.disclose.io/o/patchstack-70521b,met,met,2,46.67
 Pay.nl,https://directory.disclose.io/o/pay-nl-343e79,met,met,3,73.33
 PayNow (paynow.gg),https://directory.disclose.io/o/paynow-paynow-gg-31e954,met,met,3,71.67
-Paypal,https://directory.disclose.io/o/paypal-c11968,met,met,4,95.0
-payr.org,https://directory.disclose.io/o/payr-org-4a1d53,met,met,2,46.67
+Paypal,https://directory.disclose.io/o/paypal-c11968,api,api_only,1,20.0
+payr.org,https://directory.disclose.io/o/payr-org-4a1d53,api,api_only,1,20.0
 pcmmod,https://directory.disclose.io/o/pcmmod-9daaf2,api,api_only,1,20.0
 Pdq,https://directory.disclose.io/o/pdq-ede376,met,met,2,46.67
 Peerdom,https://directory.disclose.io/o/peerdom-889d2b,met,met,5,115.0
@@ -988,7 +988,7 @@ Shopify,https://directory.disclose.io/o/shopify-5220b4,api,api_only,1,20.0
 short,https://directory.disclose.io/o/short-b331d7,api,api_only,1,20.0
 Sick Codes,https://directory.disclose.io/o/sick-codes-b64fbc,met,met,3,71.67
 Sidefx,https://directory.disclose.io/o/sidefx-ba733b,api,api_only,1,20.0
-sighmon,https://directory.disclose.io/o/sighmon-f7bdd8,met,met,2,50.0
+sighmon,https://directory.disclose.io/o/sighmon-f7bdd8,api,api_only,2,41.7
 Signet Breedband,https://directory.disclose.io/o/signet-breedband-0aef75,met,met,4,93.33
 Simbase,https://directory.disclose.io/o/simbase-0cca27,api,api_only,1,20.0
 simpleshow,https://directory.disclose.io/o/simpleshow-c25ff3,api,api_only,1,20.0
@@ -1128,7 +1128,7 @@ travity,https://directory.disclose.io/o/travity-1db09d,met,met,2,46.67
 truconversion,https://directory.disclose.io/o/truconversion-a8a5ad,api,api_only,1,20.0
 truecaller,https://directory.disclose.io/o/truecaller-80dc4f,met,met,2,46.67
 ttcschenkon,https://directory.disclose.io/o/ttcschenkon-0b3c7b,api,api_only,1,20.0
-tu-chemnitz,https://directory.disclose.io/o/tu-chemnitz-96fc72,met,met,2,48.33
+tu-chemnitz,https://directory.disclose.io/o/tu-chemnitz-96fc72,api,api_only,1,20.0
 tuonetti (tuonetti.fi),https://directory.disclose.io/o/tuonetti-tuonetti-fi-dbf06e,met,met,2,46.67
 Turnkey,https://directory.disclose.io/o/turnkey-2fe37c,inferred,guessed,3,62.7
 tuv,https://directory.disclose.io/o/tuv-93a6b1,api,api_only,1,20.0
