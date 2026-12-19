@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:49:32+00:00",
+  "generated_at": "2026-12-19T09:24:53+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -1578,10 +1578,10 @@
       "name": "Bykea",
       "slug": "bykea-451085",
       "url": "https://directory.disclose.io/o/bykea-451085",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 2,
+      "maturity_score": 44.4,
       "claimed": false
     },
     {
@@ -3158,10 +3158,10 @@
       "name": "educacionit",
       "slug": "educacionit-55f43c",
       "url": "https://directory.disclose.io/o/educacionit-55f43c",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3468,10 +3468,10 @@
       "name": "enum GmbH",
       "slug": "enum-gmbh-65e8d8",
       "url": "https://directory.disclose.io/o/enum-gmbh-65e8d8",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 68.6,
       "claimed": false
     },
     {
@@ -4418,10 +4418,10 @@
       "name": "Gemeente Rijswijk",
       "slug": "gemeente-rijswijk-fef847",
       "url": "https://directory.disclose.io/o/gemeente-rijswijk-fef847",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -6898,10 +6898,10 @@
       "name": "Megekko",
       "slug": "megekko-038226",
       "url": "https://directory.disclose.io/o/megekko-038226",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 90.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -7728,10 +7728,10 @@
       "name": "ocf.berkeley",
       "slug": "ocf-berkeley-d1ddda",
       "url": "https://directory.disclose.io/o/ocf-berkeley-d1ddda",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8448,10 +8448,10 @@
       "name": "polyweb",
       "slug": "polyweb-cc6e2d",
       "url": "https://directory.disclose.io/o/polyweb-cc6e2d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 45.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8838,10 +8838,10 @@
       "name": "protonurl",
       "slug": "protonurl-94e256",
       "url": "https://directory.disclose.io/o/protonurl-94e256",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10138,10 +10138,10 @@
       "name": "SoSci Survey GmbH",
       "slug": "sosci-survey-gmbh-8a29b3",
       "url": "https://directory.disclose.io/o/sosci-survey-gmbh-8a29b3",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
