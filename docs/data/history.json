@@ -159,6 +159,16 @@
       "failed": 0,
       "added": [],
       "removed": []
+    },
+    {
+      "date": "2026-12-20",
+      "generated_at": "2026-12-20T09:32:56+00:00",
+      "source_mode": "api",
+      "count": 1270,
+      "scanned": 29655,
+      "failed": 0,
+      "added": [],
+      "removed": []
     }
   ]
 }

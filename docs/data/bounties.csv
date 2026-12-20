@@ -1,7 +1,7 @@
 name,url,evidence,state,maturity_level,maturity_score
 23andme,https://directory.disclose.io/o/23andme-973270,inferred,guessed,2,44.4
 2gosoftware,https://directory.disclose.io/o/2gosoftware-a3202e,api,api_only,1,20.0
-Aafje,https://directory.disclose.io/o/aafje-0fc3f6,inferred,guessed,3,64.4
+Aafje,https://directory.disclose.io/o/aafje-0fc3f6,api,api_only,1,20.0
 Aalberts,https://directory.disclose.io/o/aalberts-4aa7cd,inferred,guessed,3,63.7
 Aalten,https://directory.disclose.io/o/aalten-fc4a38,inferred,guessed,3,66.1
 Aarts,https://directory.disclose.io/o/aarts-bde27f,inferred,guessed,3,63.7
@@ -242,7 +242,7 @@ Conference Badge,https://directory.disclose.io/o/conference-badge-94238d,inferre
 ConfigCat,https://directory.disclose.io/o/configcat-462711,inferred,guessed,3,66.1
 Confirmtkt,https://directory.disclose.io/o/confirmtkt-ea5be0,met,met,2,50.0
 Consensys,https://directory.disclose.io/o/consensys-6ecaf3,inferred,guessed,3,64.4
-consentmanager,https://directory.disclose.io/o/consentmanager-075848,met,met,2,46.67
+consentmanager,https://directory.disclose.io/o/consentmanager-075848,api,api_only,1,20.0
 Construct,https://directory.disclose.io/o/construct-ba2a60,inferred,guessed,2,41.0
 Contentsquare,https://directory.disclose.io/o/contentsquare-9c0a4c,met,met,2,50.0
 Convotis,https://directory.disclose.io/o/convotis-e107f7,inferred,guessed,2,42.7
@@ -308,7 +308,7 @@ Dpgmedia,https://directory.disclose.io/o/dpgmedia-d60408,met,met,2,46.67
 Dreamsolution,https://directory.disclose.io/o/dreamsolution-aab18d,inferred,guessed,3,64.4
 e-goi,https://directory.disclose.io/o/e-goi-03c0fc,met,met,2,46.67
 eandata,https://directory.disclose.io/o/eandata-14b3ea,api,api_only,3,65.4
-easydmarc,https://directory.disclose.io/o/easydmarc-d00388,met,met,2,46.67
+easydmarc,https://directory.disclose.io/o/easydmarc-d00388,api,api_only,1,20.0
 Easyname (sprit.org),https://directory.disclose.io/o/easyname-sprit-org-07856a,met,met,2,46.67
 Eberhardt TRAVEL,https://directory.disclose.io/o/eberhardt-travel-93f0bf,api,api_only,2,41.7
 EBL,https://directory.disclose.io/o/ebl-0025c1,met,met,2,51.67
@@ -409,7 +409,7 @@ Flutteruki,https://directory.disclose.io/o/flutteruki-0a8905,met,met,4,95.0
 Fluxer,https://directory.disclose.io/o/fluxer-da62f5,api,api_only,3,68.6
 FLXS INDUSTRIES LIMITED,https://directory.disclose.io/o/flxs-industries-limited-df1b09,api,api_only,1,20.0
 Focusdigital,https://directory.disclose.io/o/focusdigital-0f4fc1,inferred,guessed,3,62.7
-Followersya,https://directory.disclose.io/o/followersya-8f53ec,met,met,2,50.0
+Followersya,https://directory.disclose.io/o/followersya-8f53ec,inferred,guessed,2,42.7
 fordtransit,https://directory.disclose.io/o/fordtransit-e3e8c5,api,api_only,3,65.1
 fortmesa,https://directory.disclose.io/o/fortmesa-e6cac8,api,api_only,1,20.0
 Forwardemail,https://directory.disclose.io/o/forwardemail-bde427,met,met,2,46.67
@@ -743,7 +743,7 @@ Nestforms,https://directory.disclose.io/o/nestforms-117e98,inferred,guessed,1,20
 Netflix,https://directory.disclose.io/o/netflix-50945c,api,api_only,1,20.0
 netlandish,https://directory.disclose.io/o/netlandish-5c8704,api,api_only,1,20.0
 netrix,https://directory.disclose.io/o/netrix-ce07d8,api,api_only,1,20.0
-netvibes,https://directory.disclose.io/o/netvibes-e523c5,met,met,2,46.67
+netvibes,https://directory.disclose.io/o/netvibes-e523c5,api,api_only,1,20.0
 networkio,https://directory.disclose.io/o/networkio-2a6528,api,api_only,1,20.0
 Neura Parse Ltd.,https://directory.disclose.io/o/neura-parse-ltd-b6b3cd,met,met,2,46.67
 Newscorp,https://directory.disclose.io/o/newscorp-7ca25d,api,api_only,3,63.4
@@ -1000,7 +1000,7 @@ Slack,https://directory.disclose.io/o/slack-d76915,inferred,guessed,3,66.1
 Slots.lv,https://directory.disclose.io/o/slots-lv-056759,inferred,guessed,2,44.4
 Smallpdf,https://directory.disclose.io/o/smallpdf-bd116f,api,api_only,2,40.0
 smart-weblications,https://directory.disclose.io/o/smart-weblications-ab1a5d,api,api_only,1,20.0
-Smartschool,https://directory.disclose.io/o/smartschool-2be0dc,met,met,4,91.67
+Smartschool,https://directory.disclose.io/o/smartschool-2be0dc,inferred,guessed,3,64.4
 Snapchat,https://directory.disclose.io/o/snapchat-ce50f9,api,api_only,1,20.0
 snoopmedia,https://directory.disclose.io/o/snoopmedia-ea8673,met,met,2,46.67
 snov,https://directory.disclose.io/o/snov-227145,met,met,2,46.67
@@ -1210,7 +1210,7 @@ Weave,https://directory.disclose.io/o/weave-9bf17f,met,met,2,46.67
 Web,https://directory.disclose.io/o/web-38a459,met,met,2,46.67
 WEB.DE,https://directory.disclose.io/o/web-de-d0bbf5,met,met,2,51.67
 Web3 Foundation,https://directory.disclose.io/o/web3-foundation-f0f5e4,inferred,guessed,2,42.7
-Webflow (webflow.com),https://directory.disclose.io/o/engagements-webflow-com-b00ca4,api,api_only,4,90.3
+Webflow (webflow.com),https://directory.disclose.io/o/engagements-webflow-com-b00ca4,api,api_only,4,91.3
 webgras,https://directory.disclose.io/o/webgras-9e10f6,api,api_only,1,20.0
 webscraper,https://directory.disclose.io/o/webscraper-6e53be,api,api_only,1,20.0
 Websniffer,https://directory.disclose.io/o/websniffer-437ebc,api,api_only,1,20.0

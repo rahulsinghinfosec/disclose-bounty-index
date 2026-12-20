@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:24:53+00:00",
+  "generated_at": "2026-12-20T09:32:56+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -28,10 +28,10 @@
       "name": "Aafje",
       "slug": "aafje-0fc3f6",
       "url": "https://directory.disclose.io/o/aafje-0fc3f6",
-      "evidence": "inferred",
-      "state": "guessed",
-      "maturity_level": 3,
-      "maturity_score": 64.4,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -2438,10 +2438,10 @@
       "name": "consentmanager",
       "slug": "consentmanager-075848",
       "url": "https://directory.disclose.io/o/consentmanager-075848",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3098,10 +3098,10 @@
       "name": "easydmarc",
       "slug": "easydmarc-d00388",
       "url": "https://directory.disclose.io/o/easydmarc-d00388",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -4108,10 +4108,10 @@
       "name": "Followersya",
       "slug": "followersya-8f53ec",
       "url": "https://directory.disclose.io/o/followersya-8f53ec",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -7448,10 +7448,10 @@
       "name": "netvibes",
       "slug": "netvibes-e523c5",
       "url": "https://directory.disclose.io/o/netvibes-e523c5",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10018,10 +10018,10 @@
       "name": "Smartschool",
       "slug": "smartschool-2be0dc",
       "url": "https://directory.disclose.io/o/smartschool-2be0dc",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -12121,7 +12121,7 @@
       "evidence": "api",
       "state": "api_only",
       "maturity_level": 4,
-      "maturity_score": 90.3,
+      "maturity_score": 91.3,
       "claimed": true
     },
     {
