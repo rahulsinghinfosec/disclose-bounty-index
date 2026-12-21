@@ -60,7 +60,7 @@ arbeitsagentur,https://directory.disclose.io/o/arbeitsagentur-3c35af,api,api_onl
 arbgae42g,https://directory.disclose.io/o/arbgae42g-dc512b,api,api_only,1,20.0
 arbonia,https://directory.disclose.io/o/arbonia-ec167c,inferred,guessed,2,41.0
 archive,https://directory.disclose.io/o/archive-5545a6,api,api_only,1,20.0
-Archway,https://directory.disclose.io/o/archway-5d7fbe,met,met,3,71.67
+Archway,https://directory.disclose.io/o/archway-5d7fbe,api,api_only,2,41.0
 As202022,https://directory.disclose.io/o/as202022-d22658,api,api_only,1,20.0
 Asana,https://directory.disclose.io/o/asana-eb249a,api,api_only,1,20.0
 asb-neustadt-sachsen,https://directory.disclose.io/o/asb-neustadt-sachsen-e9b53b,api,api_only,3,61.7
@@ -462,7 +462,7 @@ glami,https://directory.disclose.io/o/glami-406f0d,api,api_only,1,20.0
 GLIDR,https://directory.disclose.io/o/glidr-496bbc,inferred,guessed,5,100.0
 Glif,https://directory.disclose.io/o/glif-c5b876,met,met,2,48.33
 Global Fashion Group,https://directory.disclose.io/o/global-fashion-group-83148a,inferred,guessed,4,91.3
-globalpedigree,https://directory.disclose.io/o/globalpedigree-e0246f,met,met,2,48.33
+globalpedigree,https://directory.disclose.io/o/globalpedigree-e0246f,api,api_only,1,20.0
 globalsign,https://directory.disclose.io/o/globalsign-6880c6,api,api_only,1,20.0
 globalstar,https://directory.disclose.io/o/globalstar-2123bf,api,api_only,1,20.0
 Gocardless,https://directory.disclose.io/o/gocardless-484d77,met,met,2,48.33
@@ -540,7 +540,7 @@ infomaniak,https://directory.disclose.io/o/infomaniak-d7b668,met,met,2,46.67
 infomusic,https://directory.disclose.io/o/infomusic-aca9dc,met,met,2,46.67
 Infrared Finance,https://directory.disclose.io/o/infrared-finance-16716b,inferred,guessed,4,89.6
 Ingolstadt,https://directory.disclose.io/o/ingolstadt-834295,met,met,4,90.0
-Inholland University of Applied Sciences,https://directory.disclose.io/o/inholland-university-of-applied-sciences-19058a,met,met,4,95.0
+Inholland University of Applied Sciences,https://directory.disclose.io/o/inholland-university-of-applied-sciences-19058a,api,api_only,2,42.7
 Instacart,https://directory.disclose.io/o/instacart-7a4ff6,met,met,3,73.33
 Instatunnel,https://directory.disclose.io/o/instatunnel-829a65,met,met,4,91.67
 Instructure,https://directory.disclose.io/o/instructure-c9e0f3,met,met,2,46.67
@@ -994,7 +994,7 @@ Simbase,https://directory.disclose.io/o/simbase-0cca27,api,api_only,1,20.0
 simpleshow,https://directory.disclose.io/o/simpleshow-c25ff3,api,api_only,1,20.0
 simplia,https://directory.disclose.io/o/simplia-c68b7a,api,api_only,1,20.0
 SimTheory,https://directory.disclose.io/o/simtheory-b39082,inferred,guessed,3,64.4
-Sisecam,https://directory.disclose.io/o/sisecam-e98229,met,met,2,46.67
+Sisecam,https://directory.disclose.io/o/sisecam-e98229,api,api_only,1,20.0
 skiddle,https://directory.disclose.io/o/skiddle-4c896d,met,met,2,46.67
 Slack,https://directory.disclose.io/o/slack-d76915,inferred,guessed,3,66.1
 Slots.lv,https://directory.disclose.io/o/slots-lv-056759,inferred,guessed,2,44.4
@@ -1184,10 +1184,10 @@ Vimeo,https://directory.disclose.io/o/vimeo-21155f,api,api_only,1,20.0
 Vimexx,https://directory.disclose.io/o/vimexx-3497b3,inferred,guessed,3,66.1
 Virginia Tech,https://directory.disclose.io/o/virginia-tech-51f7f7,inferred,guessed,4,91.3
 Visma,https://directory.disclose.io/o/visma-e517a3,inferred,guessed,3,67.1
-Visser & Visser,https://directory.disclose.io/o/visser-visser-9cc6df,met,met,4,91.67
+Visser & Visser,https://directory.disclose.io/o/visser-visser-9cc6df,inferred,guessed,3,62.7
 visualenc,https://directory.disclose.io/o/visualenc-fed1b0,met,met,2,46.67
 visualsitemaps,https://directory.disclose.io/o/visualsitemaps-4c02e1,api,api_only,2,41.7
-voicespin,https://directory.disclose.io/o/voicespin-cca640,met,met,2,46.67
+voicespin,https://directory.disclose.io/o/voicespin-cca640,api,api_only,1,20.0
 volkv,https://directory.disclose.io/o/volkv-89f458,met,met,2,46.67
 Volteuropa,https://directory.disclose.io/o/volteuropa-6278c9,api,api_only,1,20.0
 Voyager Systems,https://directory.disclose.io/o/voyager-systems-677828,api,api_only,4,86.9
@@ -1203,7 +1203,7 @@ WakaTime,https://directory.disclose.io/o/wakatime-d1f05e,api,api_only,2,40.0
 Walletconnect,https://directory.disclose.io/o/walletconnect-d7997e,inferred,guessed,3,64.4
 watergate,https://directory.disclose.io/o/watergate-679213,api,api_only,1,20.0
 way-of-elendil,https://directory.disclose.io/o/way-of-elendil-5b0387,api,api_only,1,20.0
-wayfair,https://directory.disclose.io/o/wayfair-9094d0,met,met,2,46.67
+wayfair,https://directory.disclose.io/o/wayfair-9094d0,api,api_only,1,20.0
 Wazoku,https://directory.disclose.io/o/wazoku-4aff9e,inferred,guessed,2,42.7
 Wealthsimple,https://directory.disclose.io/o/wealthsimple-f6b857,api,api_only,1,20.0
 Weave,https://directory.disclose.io/o/weave-9bf17f,met,met,2,46.67

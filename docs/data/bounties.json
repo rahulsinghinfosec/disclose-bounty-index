@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:32:56+00:00",
+  "generated_at": "2026-12-21T10:49:30+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -618,10 +618,10 @@
       "name": "Archway",
       "slug": "archway-5d7fbe",
       "url": "https://directory.disclose.io/o/archway-5d7fbe",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 71.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 2,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -4638,10 +4638,10 @@
       "name": "globalpedigree",
       "slug": "globalpedigree-e0246f",
       "url": "https://directory.disclose.io/o/globalpedigree-e0246f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5418,10 +5418,10 @@
       "name": "Inholland University of Applied Sciences",
       "slug": "inholland-university-of-applied-sciences-19058a",
       "url": "https://directory.disclose.io/o/inholland-university-of-applied-sciences-19058a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 2,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -9958,10 +9958,10 @@
       "name": "Sisecam",
       "slug": "sisecam-e98229",
       "url": "https://directory.disclose.io/o/sisecam-e98229",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11858,10 +11858,10 @@
       "name": "Visser & Visser",
       "slug": "visser-visser-9cc6df",
       "url": "https://directory.disclose.io/o/visser-visser-9cc6df",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 62.7,
       "claimed": false
     },
     {
@@ -11888,10 +11888,10 @@
       "name": "voicespin",
       "slug": "voicespin-cca640",
       "url": "https://directory.disclose.io/o/voicespin-cca640",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -12048,10 +12048,10 @@
       "name": "wayfair",
       "slug": "wayfair-9094d0",
       "url": "https://directory.disclose.io/o/wayfair-9094d0",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
