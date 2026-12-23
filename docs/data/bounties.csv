@@ -28,7 +28,7 @@ Affise,https://directory.disclose.io/o/affise-fd6028,api,api_only,1,20.0
 afterpay,https://directory.disclose.io/o/afterpay-f4e887,met,met,2,46.67
 Agicap,https://directory.disclose.io/o/agicap-092a02,inferred,guessed,2,42.7
 agilebits,https://directory.disclose.io/o/agilebits-06ee0a,api,api_only,1,20.0
-ahgora.com,https://directory.disclose.io/o/ahgora-com-10824f,met,met,2,46.67
+ahgora.com,https://directory.disclose.io/o/ahgora-com-10824f,api,api_only,1,20.0
 Air Miles,https://directory.disclose.io/o/air-miles-ad517b,met,met,3,71.67
 Airbnb,https://directory.disclose.io/o/airbnb-c982dd,api,api_only,1,20.0
 Airtable,https://directory.disclose.io/o/airtable-3dfb84,api,api_only,1,20.0
@@ -157,7 +157,7 @@ bund.feg,https://directory.disclose.io/o/bund-feg-96a5e5,api,api_only,1,20.0
 busuu,https://directory.disclose.io/o/busuu-6ef08a,api,api_only,1,20.0
 buzzard,https://directory.disclose.io/o/buzzard-5245ce,met,met,2,46.67
 Bykea,https://directory.disclose.io/o/bykea-451085,inferred,guessed,2,44.4
-Byte Federal,https://directory.disclose.io/o/byte-federal-b2825c,met,met,3,71.67
+Byte Federal,https://directory.disclose.io/o/byte-federal-b2825c,inferred,guessed,3,66.1
 byus&co.,https://directory.disclose.io/o/byus-co-b0f327,inferred,guessed,3,67.1
 Cabify,https://directory.disclose.io/o/cabify-ab76f7,inferred,guessed,2,42.7
 Cafe Casino,https://directory.disclose.io/o/cafe-casino-3aa310,api,api_only,2,41.7
@@ -288,7 +288,7 @@ Deriv,https://directory.disclose.io/o/deriv-1dd8c6,api,api_only,1,20.0
 despegar,https://directory.disclose.io/o/despegar-e4dc1e,met,met,2,48.33
 Deutsche Telekom,https://directory.disclose.io/o/deutsche-telekom-67c80a,met,met,3,71.67
 DevCycleHQ,https://directory.disclose.io/o/devcyclehq-e143d7,api,api_only,2,41.0
-deventer,https://directory.disclose.io/o/deventer-69c22f,met,met,5,113.33
+deventer,https://directory.disclose.io/o/deventer-69c22f,inferred,guessed,3,66.1
 Devolutions,https://directory.disclose.io/o/devolutions-f87bc9,inferred,guessed,2,44.7
 devuego,https://directory.disclose.io/o/devuego-ec4ef5,api,api_only,1,20.0
 Digital Control Room,https://directory.disclose.io/o/digital-control-room-7c39ec,inferred,guessed,3,65.4
@@ -333,7 +333,7 @@ En (co.uk),https://directory.disclose.io/o/en-co-uk-9f10aa,inferred,guessed,2,46
 Engagement_teasers,https://directory.disclose.io/o/engagement_teasers-911345,inferred,guessed,2,42.7
 Engagement_teasers (moneysupermarket.com),https://directory.disclose.io/o/engagement_teasers-moneysupermarket-com-a50b0a,inferred,guessed,2,42.7
 Engagement_teasers (quidco.com),https://directory.disclose.io/o/engagement_teasers-quidco-com-0029c6,met,met,3,70.0
-Engagements,https://directory.disclose.io/o/engagements-05bb55,met,met,4,95.0
+Engagements,https://directory.disclose.io/o/engagements-05bb55,inferred,guessed,4,92.3
 Engagements (blockchain.com),https://directory.disclose.io/o/engagements-blockchain-com-aa7bf1,api,api_only,1,20.0
 Engagements (classdojo.com),https://directory.disclose.io/o/engagements-classdojo-com-d0fdce,api,api_only,3,60.0
 Engagements (co.uk),https://directory.disclose.io/o/engagements-co-uk-ffcdfd,met,met,5,116.67
@@ -621,14 +621,14 @@ Kryll,https://directory.disclose.io/o/kryll-e1b2a3,api,api_only,1,20.0
 KU Leuven,https://directory.disclose.io/o/ku-leuven-99f84b,met,met,4,93.33
 Kudelski,https://directory.disclose.io/o/kudelski-1b83bd,api,api_only,3,61.7
 kufu.co,https://directory.disclose.io/o/kufu-co-b3211d,api,api_only,1,20.0
-kyivstar,https://directory.disclose.io/o/kyivstar-88ed56,met,met,2,46.67
+kyivstar,https://directory.disclose.io/o/kyivstar-88ed56,api,api_only,1,20.0
 lachaineev,https://directory.disclose.io/o/lachaineev-2fe9bb,api,api_only,1,20.0
 lahaus,https://directory.disclose.io/o/lahaus-f598cb,api,api_only,1,20.0
 Lain.la,https://directory.disclose.io/o/lain-la-8e5e46,inferred,guessed,2,42.7
 Lamatic.ai,https://directory.disclose.io/o/lamatic-ai-e87934,api,api_only,3,66.1
 lancaster.ac,https://directory.disclose.io/o/lancaster-ac-7f863d,api,api_only,1,20.0
 Laso Finance,https://directory.disclose.io/o/laso-finance-d1f448,inferred,guessed,3,65.4
-Lazada,https://directory.disclose.io/o/lazada-27d392,met,met,2,50.0
+Lazada,https://directory.disclose.io/o/lazada-27d392,inferred,guessed,2,43.7
 leafly,https://directory.disclose.io/o/leafly-9599f5,api,api_only,1,20.0
 Legal.yahoo,https://directory.disclose.io/o/legal-yahoo-56940a,inferred,guessed,3,66.1
 lemehost,https://directory.disclose.io/o/lemehost-03ecd1,inferred,guessed,2,41.0
@@ -759,7 +759,7 @@ Nn-group,https://directory.disclose.io/o/nn-group-764631,api,api_only,1,20.0
 northern,https://directory.disclose.io/o/northern-afe899,inferred,guessed,2,44.4
 NOS,https://directory.disclose.io/o/nos-de7b4b,inferred,guessed,2,41.0
 nota,https://directory.disclose.io/o/nota-23888a,api,api_only,1,20.0
-noticeable (noticeable.io),https://directory.disclose.io/o/noticeable-noticeable-io-ffa592,met,met,2,48.33
+noticeable (noticeable.io),https://directory.disclose.io/o/noticeable-noticeable-io-ffa592,inferred,guessed,2,42.7
 novelgames,https://directory.disclose.io/o/novelgames-50bea4,met,met,2,46.67
 ns-x.cc,https://directory.disclose.io/o/ns-x-cc-c0431a,inferred,guessed,3,63.7
 ns-x.eu,https://directory.disclose.io/o/ns-x-eu-4c84d0,met,met,4,91.67
@@ -835,7 +835,7 @@ Plane,https://directory.disclose.io/o/plane-4bca0b,met,met,4,93.33
 plastiq,https://directory.disclose.io/o/plastiq-92151b,inferred,guessed,2,41.0
 Platecms,https://directory.disclose.io/o/platecms-093f9b,api,api_only,3,64.4
 Platform.sh,https://directory.disclose.io/o/platform-sh-ba1012,met,met,3,73.33
-Playbvx,https://directory.disclose.io/o/playbvx-35afe4,met,met,2,50.0
+Playbvx,https://directory.disclose.io/o/playbvx-35afe4,inferred,guessed,2,42.7
 Playtika,https://directory.disclose.io/o/playtika-d7c55d,api,api_only,1,20.0
 playxp,https://directory.disclose.io/o/playxp-07f42a,api,api_only,1,20.0
 Plex,https://directory.disclose.io/o/plex-644d8e,inferred,guessed,3,67.1
@@ -1146,7 +1146,7 @@ Ui,https://directory.disclose.io/o/ui-721d90,inferred,guessed,2,43.7
 Uipath,https://directory.disclose.io/o/uipath-2eb120,met,met,2,48.33
 Ukraine.com,https://directory.disclose.io/o/ukraine-com-9d23b2,api,api_only,1,20.0
 umraniyetip,https://directory.disclose.io/o/umraniyetip-5cfed5,api,api_only,1,20.0
-Unblu,https://directory.disclose.io/o/unblu-5b78d2,met,met,2,48.33
+Unblu,https://directory.disclose.io/o/unblu-5b78d2,api,api_only,1,20.0
 Unblu (unblu.com),https://directory.disclose.io/o/unblu-unblu-com-115b03,api,api_only,1,20.0
 unc,https://directory.disclose.io/o/unc-2e66b2,met,met,2,46.67
 unchain,https://directory.disclose.io/o/unchain-5e9939,api,api_only,1,20.0
