@@ -128,7 +128,7 @@ Blockaway,https://directory.disclose.io/o/blockaway-6bae7f,api,api_only,1,20.0
 blogboxapp,https://directory.disclose.io/o/blogboxapp-f272b1,met,met,2,46.67
 blophome,https://directory.disclose.io/o/blophome-e38c96,api,api_only,1,20.0
 blueplanetbiomes,https://directory.disclose.io/o/blueplanetbiomes-19a6dc,met,met,2,46.67
-Bmwgroup,https://directory.disclose.io/o/bmwgroup-45a795,met,met,2,51.67
+Bmwgroup,https://directory.disclose.io/o/bmwgroup-45a795,inferred,guessed,2,43.7
 bnamed,https://directory.disclose.io/o/bnamed-19a4b6,met,met,2,46.67
 boatsonline.com,https://directory.disclose.io/o/boatsonline-com-4bb44d,api,api_only,1,20.0
 Bokadirekt,https://directory.disclose.io/o/bokadirekt-adc68c,inferred,guessed,2,43.7
@@ -146,7 +146,7 @@ Braze_inc,https://directory.disclose.io/o/braze_inc-f8e3e8,api,api_only,1,20.0
 Bridgy,https://directory.disclose.io/o/bridgy-6cfa26,api,api_only,2,43.4
 broadpeak,https://directory.disclose.io/o/broadpeak-275a6c,inferred,guessed,2,41.0
 brooktec,https://directory.disclose.io/o/brooktec-e49332,met,met,2,48.33
-BS&F Groep,https://directory.disclose.io/o/bs-f-groep-527d81,met,met,4,93.33
+BS&F Groep,https://directory.disclose.io/o/bs-f-groep-527d81,inferred,guessed,3,64.4
 Bugbounty.compass-security,https://directory.disclose.io/o/bugbounty-compass-security-e2ace2,met,met,2,53.33
 Bugbounty.zohocorp,https://directory.disclose.io/o/bugbounty-zohocorp-124bc0,inferred,guessed,2,43.7
 Bugcrowd,https://directory.disclose.io/o/bugcrowd-760a4d,api,api_only,3,60.0
@@ -275,7 +275,7 @@ Datadog (datadoghq.eu),https://directory.disclose.io/o/datadog-datadoghq-eu-bf28
 dataiku,https://directory.disclose.io/o/dataiku-d4c9d4,api,api_only,1,20.0
 dd3ah,https://directory.disclose.io/o/dd3ah-1d393b,api,api_only,1,20.0
 de Alliantie,https://directory.disclose.io/o/de-alliantie-4aa0d4,inferred,guessed,3,66.1
-DE BLOCK-IT,https://directory.disclose.io/o/de-block-it-da985a,met,met,4,91.67
+DE BLOCK-IT,https://directory.disclose.io/o/de-block-it-da985a,inferred,guessed,3,65.4
 De Nederlandsche Bank,https://directory.disclose.io/o/de-nederlandsche-bank-e6ff42,inferred,guessed,3,67.9
 Decos,https://directory.disclose.io/o/decos-8e6e2c,met,met,4,95.0
 Decos (fixi.nl),https://directory.disclose.io/o/decos-fixi-nl-3d43c5,api,api_only,1,20.0
@@ -358,7 +358,7 @@ Evps,https://directory.disclose.io/o/evps-13f251,inferred,guessed,3,67.1
 ewb,https://directory.disclose.io/o/ewb-9059db,api,api_only,1,20.0
 exam,https://directory.disclose.io/o/exam-0ed61f,inferred,guessed,2,41.0
 Excello,https://directory.disclose.io/o/excello-fce42f,api,api_only,3,65.1
-Exness,https://directory.disclose.io/o/exness-7722c2,met,met,4,95.0
+Exness,https://directory.disclose.io/o/exness-7722c2,api,api_only,1,20.0
 Exonet,https://directory.disclose.io/o/exonet-d28947,inferred,guessed,3,67.1
 expressvpn,https://directory.disclose.io/o/expressvpn-3dcb1c,api,api_only,2,40.0
 f-secure,https://directory.disclose.io/o/f-secure-ad4d5e,met,met,2,46.67
@@ -591,7 +591,7 @@ Keeper Security,https://directory.disclose.io/o/keeper-security-b6c3ba,met,met,2
 keliweb,https://directory.disclose.io/o/keliweb-ecb7c0,api,api_only,1,20.0
 kescher,https://directory.disclose.io/o/kescher-96b74f,api,api_only,2,43.4
 Keycloak,https://directory.disclose.io/o/keycloak-32eed4,met,met,2,50.0
-keytos,https://directory.disclose.io/o/keytos-7afd0d,met,met,2,46.67
+keytos,https://directory.disclose.io/o/keytos-7afd0d,api,api_only,1,20.0
 Keyyo,https://directory.disclose.io/o/keyyo-1696ce,api,api_only,2,40.0
 Kiln,https://directory.disclose.io/o/kiln-95331a,inferred,guessed,3,66.1
 kindredgroup,https://directory.disclose.io/o/kindredgroup-8a7e67,inferred,guessed,1,20.0
@@ -648,7 +648,7 @@ LINE Corporation,https://directory.disclose.io/o/line-corporation-52a9b7,met,met
 Linear,https://directory.disclose.io/o/linear-e25c03,inferred,guessed,3,66.1
 Linkedin,https://directory.disclose.io/o/linkedin-7c790e,met,met,4,96.67
 linqhost,https://directory.disclose.io/o/linqhost-3e3c23,api,api_only,1,20.0
-linuxsec,https://directory.disclose.io/o/linuxsec-e131df,met,met,2,46.67
+linuxsec,https://directory.disclose.io/o/linuxsec-e131df,api,api_only,1,20.0
 lionshome,https://directory.disclose.io/o/lionshome-a06656,api,api_only,1,20.0
 Lisse,https://directory.disclose.io/o/lisse-23cff0,met,met,5,113.33
 liveandinvestoverseas,https://directory.disclose.io/o/liveandinvestoverseas-6f2fac,met,met,2,46.67
@@ -677,7 +677,7 @@ MakePlans,https://directory.disclose.io/o/makeplans-16f73d,api,api_only,1,20.0
 malagacar,https://directory.disclose.io/o/malagacar-ac9b6f,api,api_only,1,20.0
 Malwarebytes,https://directory.disclose.io/o/malwarebytes-7fc85a,met,met,2,50.0
 ManoMano,https://directory.disclose.io/o/manomano-10646f,api,api_only,1,20.0
-maps,https://directory.disclose.io/o/maps-8068d8,met,met,2,48.33
+maps,https://directory.disclose.io/o/maps-8068d8,api,api_only,1,20.0
 Marriott,https://directory.disclose.io/o/marriott-a89443,met,met,4,93.33
 Marriott (vacationsbymarriott.com),https://directory.disclose.io/o/marriott-vacationsbymarriott-com-c7f871,inferred,guessed,3,68.9
 marvvy,https://directory.disclose.io/o/marvvy-2a0a5b,met,met,2,46.67
@@ -716,7 +716,7 @@ Moonpig,https://directory.disclose.io/o/moonpig-8acfe9,met,met,2,48.33
 motoinzerce,https://directory.disclose.io/o/motoinzerce-475621,api,api_only,1,20.0
 mousepawmedia,https://directory.disclose.io/o/mousepawmedia-9cfc43,api,api_only,1,20.0
 Moxio,https://directory.disclose.io/o/moxio-e6281c,met,met,4,93.33
-mozanim,https://directory.disclose.io/o/mozanim-96e3a5,met,met,2,46.67
+mozanim,https://directory.disclose.io/o/mozanim-96e3a5,api,api_only,1,20.0
 Mozdomains,https://directory.disclose.io/o/mozdomains-3c2ded,api,api_only,1,20.0
 Multiple municipalities in the Netherlands,https://directory.disclose.io/o/multiple-municipalities-in-the-netherlands-adce4f,inferred,guessed,3,68.9
 Municipality of Bergen,https://directory.disclose.io/o/municipality-of-bergen-8d3a93,inferred,guessed,3,67.9
@@ -834,7 +834,7 @@ Pixiv,https://directory.disclose.io/o/pixiv-a791c1,api,api_only,1,20.0
 Plane,https://directory.disclose.io/o/plane-4bca0b,met,met,4,93.33
 plastiq,https://directory.disclose.io/o/plastiq-92151b,inferred,guessed,2,41.0
 Platecms,https://directory.disclose.io/o/platecms-093f9b,api,api_only,3,64.4
-Platform.sh,https://directory.disclose.io/o/platform-sh-ba1012,met,met,3,73.33
+Platform.sh,https://directory.disclose.io/o/platform-sh-ba1012,api,api_only,3,66.9
 Playbvx,https://directory.disclose.io/o/playbvx-35afe4,inferred,guessed,2,42.7
 Playtika,https://directory.disclose.io/o/playtika-d7c55d,api,api_only,1,20.0
 playxp,https://directory.disclose.io/o/playxp-07f42a,api,api_only,1,20.0
@@ -902,7 +902,7 @@ qwant,https://directory.disclose.io/o/qwant-916bda,api,api_only,1,20.0
 Qwilr,https://directory.disclose.io/o/qwilr-a41909,inferred,guessed,3,67.1
 Radboudumc,https://directory.disclose.io/o/radboudumc-ad7927,inferred,guessed,3,66.1
 Ragie,https://directory.disclose.io/o/ragie-b89a65,met,met,2,50.0
-Raiffeisen,https://directory.disclose.io/o/raiffeisen-5756e2,met,met,3,70.0
+Raiffeisen,https://directory.disclose.io/o/raiffeisen-5756e2,api,api_only,3,65.1
 Rally,https://directory.disclose.io/o/rally-fdc5d8,api,api_only,2,41.7
 Rang De,https://directory.disclose.io/o/rang-de-22d63a,inferred,guessed,2,45.4
 Rb-media,https://directory.disclose.io/o/rb-media-d59be1,inferred,guessed,3,67.1
@@ -981,7 +981,7 @@ SessionLab,https://directory.disclose.io/o/sessionlab-85d5d5,api,api_only,3,63.4
 Sevenymedia,https://directory.disclose.io/o/sevenymedia-3b8b4f,api,api_only,1,20.0
 Seznam (seznam.cz),https://directory.disclose.io/o/seznam-seznam-cz-6e7809,inferred,guessed,4,90.6
 sfbx,https://directory.disclose.io/o/sfbx-5c95c6,api,api_only,1,20.0
-shakeit,https://directory.disclose.io/o/shakeit-6fec9b,met,met,2,46.67
+shakeit,https://directory.disclose.io/o/shakeit-6fec9b,api,api_only,1,20.0
 Shakepay,https://directory.disclose.io/o/shakepay-e1686d,inferred,guessed,3,67.9
 sharesies.co,https://directory.disclose.io/o/sharesies-co-a0b115,api,api_only,1,20.0
 Shopify,https://directory.disclose.io/o/shopify-5220b4,api,api_only,1,20.0
@@ -1015,7 +1015,7 @@ soniccharge,https://directory.disclose.io/o/soniccharge-efa14b,api,api_only,1,20
 SoSci Survey GmbH,https://directory.disclose.io/o/sosci-survey-gmbh-8a29b3,inferred,guessed,3,67.9
 sparebank1,https://directory.disclose.io/o/sparebank1-5e5522,met,met,2,46.67
 spareroom.co,https://directory.disclose.io/o/spareroom-co-5da276,met,met,2,46.67
-spareroom.co (spareroom.com),https://directory.disclose.io/o/spareroom-co-spareroom-com-3663f0,met,met,2,46.67
+spareroom.co (spareroom.com),https://directory.disclose.io/o/spareroom-co-spareroom-com-3663f0,api,api_only,1,20.0
 Speakup,https://directory.disclose.io/o/speakup-02ccd2,inferred,guessed,3,64.4
 spendesk,https://directory.disclose.io/o/spendesk-1a870e,met,met,2,48.33
 Spielwork,https://directory.disclose.io/o/spielwork-da0221,met,met,4,90.0
@@ -1120,7 +1120,7 @@ TopK,https://directory.disclose.io/o/topk-8678f7,met,met,3,70.0
 TorBox,https://directory.disclose.io/o/torbox-e73e1e,met,met,2,48.33
 Toyota (toyota.ch),https://directory.disclose.io/o/toyota-toyota-ch-6a15f9,met,met,2,46.67
 traderlink,https://directory.disclose.io/o/traderlink-d629fc,api,api_only,1,20.0
-Tradingview,https://directory.disclose.io/o/tradingview-cacb02,met,met,2,48.33
+Tradingview,https://directory.disclose.io/o/tradingview-cacb02,inferred,guessed,2,42.7
 TransIP,https://directory.disclose.io/o/transip-263b2f,inferred,guessed,3,66.1
 travelfish,https://directory.disclose.io/o/travelfish-cc2212,api,api_only,1,20.0
 TRaViS,https://directory.disclose.io/o/travis-3a912d,met,met,2,48.33
@@ -1239,7 +1239,7 @@ wow-petguide,https://directory.disclose.io/o/wow-petguide-7d4566,api,api_only,1,
 wpzoom,https://directory.disclose.io/o/wpzoom-1c84a4,api,api_only,1,20.0
 wunderflats,https://directory.disclose.io/o/wunderflats-f62c11,api,api_only,1,20.0
 x,https://directory.disclose.io/o/x-1d5d5a,api,api_only,1,20.0
-Xeal,https://directory.disclose.io/o/xeal-fe25e8,met,met,4,93.33
+Xeal,https://directory.disclose.io/o/xeal-fe25e8,inferred,guessed,3,66.1
 XLReporting,https://directory.disclose.io/o/xlreporting-a259bd,inferred,guessed,3,62.7
 XPOS,https://directory.disclose.io/o/xpos-e46061,inferred,guessed,3,66.1
 XRP Toolkit,https://directory.disclose.io/o/xrp-toolkit-57f52e,inferred,guessed,3,66.1

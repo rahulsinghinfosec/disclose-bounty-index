@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:21:30+00:00",
+  "generated_at": "2026-12-24T10:37:28+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -1298,10 +1298,10 @@
       "name": "Bmwgroup",
       "slug": "bmwgroup-45a795",
       "url": "https://directory.disclose.io/o/bmwgroup-45a795",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 51.67,
+      "maturity_score": 43.7,
       "claimed": false
     },
     {
@@ -1478,10 +1478,10 @@
       "name": "BS&F Groep",
       "slug": "bs-f-groep-527d81",
       "url": "https://directory.disclose.io/o/bs-f-groep-527d81",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -2768,10 +2768,10 @@
       "name": "DE BLOCK-IT",
       "slug": "de-block-it-da985a",
       "url": "https://directory.disclose.io/o/de-block-it-da985a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 65.4,
       "claimed": false
     },
     {
@@ -3598,10 +3598,10 @@
       "name": "Exness",
       "slug": "exness-7722c2",
       "url": "https://directory.disclose.io/o/exness-7722c2",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5928,10 +5928,10 @@
       "name": "keytos",
       "slug": "keytos-7afd0d",
       "url": "https://directory.disclose.io/o/keytos-7afd0d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6498,10 +6498,10 @@
       "name": "linuxsec",
       "slug": "linuxsec-e131df",
       "url": "https://directory.disclose.io/o/linuxsec-e131df",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6788,10 +6788,10 @@
       "name": "maps",
       "slug": "maps-8068d8",
       "url": "https://directory.disclose.io/o/maps-8068d8",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7178,10 +7178,10 @@
       "name": "mozanim",
       "slug": "mozanim-96e3a5",
       "url": "https://directory.disclose.io/o/mozanim-96e3a5",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8358,10 +8358,10 @@
       "name": "Platform.sh",
       "slug": "platform-sh-ba1012",
       "url": "https://directory.disclose.io/o/platform-sh-ba1012",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 3,
-      "maturity_score": 73.33,
+      "maturity_score": 66.9,
       "claimed": false
     },
     {
@@ -9038,10 +9038,10 @@
       "name": "Raiffeisen",
       "slug": "raiffeisen-5756e2",
       "url": "https://directory.disclose.io/o/raiffeisen-5756e2",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 3,
-      "maturity_score": 70.0,
+      "maturity_score": 65.1,
       "claimed": false
     },
     {
@@ -9828,10 +9828,10 @@
       "name": "shakeit",
       "slug": "shakeit-6fec9b",
       "url": "https://directory.disclose.io/o/shakeit-6fec9b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10168,10 +10168,10 @@
       "name": "spareroom.co (spareroom.com)",
       "slug": "spareroom-co-spareroom-com-3663f0",
       "url": "https://directory.disclose.io/o/spareroom-co-spareroom-com-3663f0",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11218,10 +11218,10 @@
       "name": "Tradingview",
       "slug": "tradingview-cacb02",
       "url": "https://directory.disclose.io/o/tradingview-cacb02",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -12408,10 +12408,10 @@
       "name": "Xeal",
       "slug": "xeal-fe25e8",
       "url": "https://directory.disclose.io/o/xeal-fe25e8",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
