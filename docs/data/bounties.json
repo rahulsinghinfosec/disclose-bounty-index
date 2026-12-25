@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:37:28+00:00",
+  "generated_at": "2026-12-25T10:46:46+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -1068,10 +1068,10 @@
       "name": "berein",
       "slug": "berein-79431c",
       "url": "https://directory.disclose.io/o/berein-79431c",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -2208,10 +2208,10 @@
       "name": "cncenter",
       "slug": "cncenter-732340",
       "url": "https://directory.disclose.io/o/cncenter-732340",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5248,10 +5248,10 @@
       "name": "I Paid That",
       "slug": "i-paid-that-1ef4f6",
       "url": "https://directory.disclose.io/o/i-paid-that-1ef4f6",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 96.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
@@ -6708,10 +6708,10 @@
       "name": "magiceden",
       "slug": "magiceden-c95cbb",
       "url": "https://directory.disclose.io/o/magiceden-c95cbb",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7118,10 +7118,10 @@
       "name": "moneyfarm",
       "slug": "moneyfarm-66c13f",
       "url": "https://directory.disclose.io/o/moneyfarm-66c13f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7518,10 +7518,10 @@
       "name": "Nh1816 Verzekeringen",
       "slug": "nh1816-verzekeringen-6f4512",
       "url": "https://directory.disclose.io/o/nh1816-verzekeringen-6f4512",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 5,
-      "maturity_score": 115.0,
+      "maturity_score": 100.0,
       "claimed": false
     },
     {
@@ -8518,10 +8518,10 @@
       "name": "pr0gramm",
       "slug": "pr0gramm-20197a",
       "url": "https://directory.disclose.io/o/pr0gramm-20197a",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9408,10 +9408,10 @@
       "name": "ROC Midden Nederland",
       "slug": "roc-midden-nederland-f14156",
       "url": "https://directory.disclose.io/o/roc-midden-nederland-f14156",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
@@ -10698,10 +10698,10 @@
       "name": "Synology Inc.",
       "slug": "synology-inc-000a59",
       "url": "https://directory.disclose.io/o/synology-inc-000a59",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 53.33,
+      "maturity_score": 45.4,
       "claimed": false
     },
     {
@@ -10768,10 +10768,10 @@
       "name": "taqt.co",
       "slug": "taqt-co-bc8c25",
       "url": "https://directory.disclose.io/o/taqt-co-bc8c25",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10988,10 +10988,10 @@
       "name": "Thermondo",
       "slug": "thermondo-ff1f64",
       "url": "https://directory.disclose.io/o/thermondo-ff1f64",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -12628,10 +12628,10 @@
       "name": "Zomerweek",
       "slug": "zomerweek-3a831e",
       "url": "https://directory.disclose.io/o/zomerweek-3a831e",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
