@@ -107,7 +107,7 @@ Belvo Technologies Inc,https://directory.disclose.io/o/belvo-technologies-inc-90
 Benzinga,https://directory.disclose.io/o/benzinga-278fd5,inferred,guessed,2,42.7
 berein,https://directory.disclose.io/o/berein-79431c,api,api_only,1,20.0
 Berenschot,https://directory.disclose.io/o/berenschot-eda3f7,inferred,guessed,3,64.4
-beta.gouv.fr,https://directory.disclose.io/o/beta-gouv-fr-602171,met,met,3,68.33
+beta.gouv.fr,https://directory.disclose.io/o/beta-gouv-fr-602171,api,api_only,2,43.4
 bexio,https://directory.disclose.io/o/bexio-04d437,api,api_only,1,20.0
 beycome,https://directory.disclose.io/o/beycome-8416ac,inferred,guessed,2,44.4
 bigspark,https://directory.disclose.io/o/bigspark-3ec1b7,api,api_only,1,20.0
@@ -361,7 +361,7 @@ Excello,https://directory.disclose.io/o/excello-fce42f,api,api_only,3,65.1
 Exness,https://directory.disclose.io/o/exness-7722c2,api,api_only,1,20.0
 Exonet,https://directory.disclose.io/o/exonet-d28947,inferred,guessed,3,67.1
 expressvpn,https://directory.disclose.io/o/expressvpn-3dcb1c,api,api_only,2,40.0
-f-secure,https://directory.disclose.io/o/f-secure-ad4d5e,met,met,2,46.67
+f-secure,https://directory.disclose.io/o/f-secure-ad4d5e,api,api_only,1,20.0
 f1technical,https://directory.disclose.io/o/f1technical-24a9c3,api,api_only,1,20.0
 FamFinder,https://directory.disclose.io/o/famfinder-da9378,met,met,3,70.0
 familienservice,https://directory.disclose.io/o/familienservice-62e827,api,api_only,1,20.0
@@ -482,7 +482,7 @@ Greetz,https://directory.disclose.io/o/greetz-dfdff9,inferred,guessed,2,46.1
 Grindr,https://directory.disclose.io/o/grindr-628d13,api,api_only,1,20.0
 Growteq,https://directory.disclose.io/o/growteq-442a44,inferred,guessed,3,67.1
 gt2021.org,https://directory.disclose.io/o/gt2021-org-fd2b51,api,api_only,1,20.0
-Guardian360,https://directory.disclose.io/o/guardian360-58d893,met,met,5,115.0
+Guardian360,https://directory.disclose.io/o/guardian360-58d893,inferred,guessed,3,67.1
 Guardian360 (guardian360.de),https://directory.disclose.io/o/guardian360-guardian360-de-ad2936,inferred,guessed,3,67.1
 Guardian360 (guardian360.eu),https://directory.disclose.io/o/guardian360-guardian360-eu-572461,met,met,3,71.67
 Guardian360 (guardian360.nl),https://directory.disclose.io/o/guardian360-guardian360-nl-75a934,met,met,5,115.0
@@ -543,7 +543,7 @@ Ingolstadt,https://directory.disclose.io/o/ingolstadt-834295,met,met,4,90.0
 Inholland University of Applied Sciences,https://directory.disclose.io/o/inholland-university-of-applied-sciences-19058a,api,api_only,2,42.7
 Instacart,https://directory.disclose.io/o/instacart-7a4ff6,met,met,3,73.33
 Instatunnel,https://directory.disclose.io/o/instatunnel-829a65,met,met,4,91.67
-Instructure,https://directory.disclose.io/o/instructure-c9e0f3,met,met,2,46.67
+Instructure,https://directory.disclose.io/o/instructure-c9e0f3,api,api_only,1,20.0
 Integrate.io,https://directory.disclose.io/o/integrate-io-f63e9b,met,met,2,46.67
 Integromat,https://directory.disclose.io/o/integromat-b5ed48,inferred,guessed,2,45.4
 Intel,https://directory.disclose.io/o/intel-a3c79b,api,api_only,2,40.0
@@ -569,7 +569,7 @@ Jenkinsci,https://directory.disclose.io/o/jenkinsci-56b1e7,api,api_only,2,43.4
 JetBackup,https://directory.disclose.io/o/jetbackup-08e907,met,met,3,70.0
 Jetbrains,https://directory.disclose.io/o/jetbrains-5ecffb,inferred,guessed,2,42.7
 jio,https://directory.disclose.io/o/jio-275945,met,met,2,46.67
-jumpseller,https://directory.disclose.io/o/jumpseller-ede153,met,met,2,48.33
+jumpseller,https://directory.disclose.io/o/jumpseller-ede153,inferred,guessed,2,46.1
 jungfrau,https://directory.disclose.io/o/jungfrau-fbbb09,api,api_only,1,20.0
 Jungol,https://directory.disclose.io/o/jungol-092994,api,api_only,1,20.0
 junico,https://directory.disclose.io/o/junico-77496f,inferred,guessed,2,41.0
@@ -989,7 +989,7 @@ short,https://directory.disclose.io/o/short-b331d7,api,api_only,1,20.0
 Sick Codes,https://directory.disclose.io/o/sick-codes-b64fbc,met,met,3,71.67
 Sidefx,https://directory.disclose.io/o/sidefx-ba733b,api,api_only,1,20.0
 sighmon,https://directory.disclose.io/o/sighmon-f7bdd8,api,api_only,2,41.7
-Signet Breedband,https://directory.disclose.io/o/signet-breedband-0aef75,met,met,4,93.33
+Signet Breedband,https://directory.disclose.io/o/signet-breedband-0aef75,inferred,guessed,3,67.9
 Simbase,https://directory.disclose.io/o/simbase-0cca27,api,api_only,1,20.0
 simpleshow,https://directory.disclose.io/o/simpleshow-c25ff3,api,api_only,1,20.0
 simplia,https://directory.disclose.io/o/simplia-c68b7a,api,api_only,1,20.0
@@ -1225,7 +1225,7 @@ Whatbox,https://directory.disclose.io/o/whatbox-e82a7e,met,met,5,116.67
 Whereby,https://directory.disclose.io/o/whereby-361982,inferred,guessed,3,67.1
 whkt,https://directory.disclose.io/o/whkt-d1182a,api,api_only,1,20.0
 wiels,https://directory.disclose.io/o/wiels-b107e8,api,api_only,1,20.0
-Wigo4it,https://directory.disclose.io/o/wigo4it-01b385,met,met,4,91.67
+Wigo4it,https://directory.disclose.io/o/wigo4it-01b385,inferred,guessed,3,68.9
 willhaben,https://directory.disclose.io/o/willhaben-2abb40,met,met,2,46.67
 Wingmate,https://directory.disclose.io/o/wingmate-0a4bfa,met,met,3,70.0
 withpersona,https://directory.disclose.io/o/withpersona-05178a,api,api_only,1,20.0

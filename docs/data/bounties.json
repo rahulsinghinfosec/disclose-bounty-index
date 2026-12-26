@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:46:46+00:00",
+  "generated_at": "2026-12-26T10:15:56+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -1088,10 +1088,10 @@
       "name": "beta.gouv.fr",
       "slug": "beta-gouv-fr-602171",
       "url": "https://directory.disclose.io/o/beta-gouv-fr-602171",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 68.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 2,
+      "maturity_score": 43.4,
       "claimed": false
     },
     {
@@ -3628,10 +3628,10 @@
       "name": "f-secure",
       "slug": "f-secure-ad4d5e",
       "url": "https://directory.disclose.io/o/f-secure-ad4d5e",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -4838,10 +4838,10 @@
       "name": "Guardian360",
       "slug": "guardian360-58d893",
       "url": "https://directory.disclose.io/o/guardian360-58d893",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 5,
-      "maturity_score": 115.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
@@ -5448,10 +5448,10 @@
       "name": "Instructure",
       "slug": "instructure-c9e0f3",
       "url": "https://directory.disclose.io/o/instructure-c9e0f3",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5708,10 +5708,10 @@
       "name": "jumpseller",
       "slug": "jumpseller-ede153",
       "url": "https://directory.disclose.io/o/jumpseller-ede153",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 46.1,
       "claimed": false
     },
     {
@@ -9908,10 +9908,10 @@
       "name": "Signet Breedband",
       "slug": "signet-breedband-0aef75",
       "url": "https://directory.disclose.io/o/signet-breedband-0aef75",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
@@ -12268,10 +12268,10 @@
       "name": "Wigo4it",
       "slug": "wigo4it-01b385",
       "url": "https://directory.disclose.io/o/wigo4it-01b385",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
