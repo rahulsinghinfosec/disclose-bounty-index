@@ -75,7 +75,7 @@ Attensi,https://directory.disclose.io/o/attensi-2ed6d0,inferred,guessed,3,65.4
 Automattic,https://directory.disclose.io/o/automattic-3a4aa2,met,met,3,73.33
 Auxforgesdevulcain,https://directory.disclose.io/o/auxforgesdevulcain-356706,api,api_only,1,20.0
 Aveva,https://directory.disclose.io/o/aveva-fb0fe6,api,api_only,2,40.0
-avito (avito.ru),https://directory.disclose.io/o/avito-avito-ru-6574b7,met,met,4,95.0
+avito (avito.ru),https://directory.disclose.io/o/avito-avito-ru-6574b7,api,api_only,1,20.0
 AVROTROS,https://directory.disclose.io/o/avrotros-71398f,inferred,guessed,3,64.4
 avtoshara.kiev,https://directory.disclose.io/o/avtoshara-kiev-ecf3e0,met,met,2,46.67
 axelspringer,https://directory.disclose.io/o/axelspringer-d7733f,api,api_only,1,20.0
@@ -769,7 +769,7 @@ NumberGuru,https://directory.disclose.io/o/numberguru-8fb87f,met,met,3,70.0
 Numerai,https://directory.disclose.io/o/numerai-4be172,inferred,guessed,2,42.7
 numismatica.info,https://directory.disclose.io/o/numismatica-info-5c58bb,met,met,2,46.67
 nutcrackers,https://directory.disclose.io/o/nutcrackers-25822b,api,api_only,1,20.0
-nuug,https://directory.disclose.io/o/nuug-f9d920,met,met,2,46.67
+nuug,https://directory.disclose.io/o/nuug-f9d920,api,api_only,1,20.0
 NWB Bank,https://directory.disclose.io/o/nwb-bank-67e161,inferred,guessed,3,66.1
 ocf.berkeley,https://directory.disclose.io/o/ocf-berkeley-d1ddda,api,api_only,1,20.0
 oda,https://directory.disclose.io/o/oda-d2b64a,inferred,guessed,2,41.0
@@ -880,7 +880,7 @@ Programs (simscale.com),https://directory.disclose.io/o/programs-simscale-com-22
 Programs (telenet.be),https://directory.disclose.io/o/programs-telenet-be-a6fd4d,api,api_only,1,20.0
 Programs (uphold.com),https://directory.disclose.io/o/programs-uphold-com-a8cd29,inferred,guessed,3,66.1
 projectadmission,https://directory.disclose.io/o/projectadmission-9a9a9c,api,api_only,1,20.0
-projectadmission (projectadmission.com),https://directory.disclose.io/o/projectadmission-projectadmission-com-4f74c9,met,met,2,48.33
+projectadmission (projectadmission.com),https://directory.disclose.io/o/projectadmission-projectadmission-com-4f74c9,api,api_only,1,20.0
 Proton,https://directory.disclose.io/o/proton-60778a,inferred,guessed,4,89.6
 protonurl,https://directory.disclose.io/o/protonurl-94e256,api,api_only,1,20.0
 Prusa Research,https://directory.disclose.io/o/prusa-research-c63615,met,met,3,70.0
@@ -901,7 +901,7 @@ Quiq,https://directory.disclose.io/o/quiq-478078,inferred,guessed,2,46.1
 qwant,https://directory.disclose.io/o/qwant-916bda,api,api_only,1,20.0
 Qwilr,https://directory.disclose.io/o/qwilr-a41909,inferred,guessed,3,67.1
 Radboudumc,https://directory.disclose.io/o/radboudumc-ad7927,inferred,guessed,3,66.1
-Ragie,https://directory.disclose.io/o/ragie-b89a65,met,met,2,50.0
+Ragie,https://directory.disclose.io/o/ragie-b89a65,api,api_only,2,41.7
 Raiffeisen,https://directory.disclose.io/o/raiffeisen-5756e2,api,api_only,3,65.1
 Rally,https://directory.disclose.io/o/rally-fdc5d8,api,api_only,2,41.7
 Rang De,https://directory.disclose.io/o/rang-de-22d63a,inferred,guessed,2,45.4
@@ -914,7 +914,7 @@ Realself,https://directory.disclose.io/o/realself-c081d6,api,api_only,1,20.0
 Rec Room,https://directory.disclose.io/o/rec-room-9e8d6e,met,met,4,96.67
 Reddit,https://directory.disclose.io/o/reddit-85971d,inferred,guessed,3,67.1
 Redpanda,https://directory.disclose.io/o/redpanda-45cbf2,api,api_only,1,20.0
-Releasedsoftware,https://directory.disclose.io/o/releasedsoftware-9c9519,met,met,2,46.67
+Releasedsoftware,https://directory.disclose.io/o/releasedsoftware-9c9519,api,api_only,1,20.0
 RemedyMeds,https://directory.disclose.io/o/remedymeds-1f4947,met,met,4,93.33
 remindhq,https://directory.disclose.io/o/remindhq-bccf06,met,met,2,46.67
 Remitly,https://directory.disclose.io/o/remitly-ec89d4,met,met,3,70.0
@@ -976,7 +976,7 @@ sendpulse,https://directory.disclose.io/o/sendpulse-71d599,met,met,2,46.67
 Senteon,https://directory.disclose.io/o/senteon-caa440,inferred,guessed,3,64.4
 sentinelone,https://directory.disclose.io/o/sentinelone-60c64f,api,api_only,1,20.0
 Sentyron,https://directory.disclose.io/o/sentyron-958189,inferred,guessed,2,44.4
-Servinga,https://directory.disclose.io/o/servinga-bd9d0f,met,met,4,91.67
+Servinga,https://directory.disclose.io/o/servinga-bd9d0f,inferred,guessed,2,46.1
 SessionLab,https://directory.disclose.io/o/sessionlab-85d5d5,api,api_only,3,63.4
 Sevenymedia,https://directory.disclose.io/o/sevenymedia-3b8b4f,api,api_only,1,20.0
 Seznam (seznam.cz),https://directory.disclose.io/o/seznam-seznam-cz-6e7809,inferred,guessed,4,90.6
@@ -1233,7 +1233,7 @@ WithSecure,https://directory.disclose.io/o/withsecure-0fcb57,inferred,guessed,2,
 Wiz,https://directory.disclose.io/o/wiz-a83a1c,inferred,guessed,2,45.4
 WMDA,https://directory.disclose.io/o/wmda-708f30,met,met,5,115.0
 Wolfia,https://directory.disclose.io/o/wolfia-513f55,inferred,guessed,2,47.9
-Worldstream,https://directory.disclose.io/o/worldstream-8e1c30,met,met,3,70.0
+Worldstream,https://directory.disclose.io/o/worldstream-8e1c30,inferred,guessed,3,64.4
 Wormhole,https://directory.disclose.io/o/wormhole-a1ed19,inferred,guessed,2,42.7
 wow-petguide,https://directory.disclose.io/o/wow-petguide-7d4566,api,api_only,1,20.0
 wpzoom,https://directory.disclose.io/o/wpzoom-1c84a4,api,api_only,1,20.0
@@ -1248,7 +1248,7 @@ Y42,https://directory.disclose.io/o/y42-b837aa,met,met,5,115.0
 Yelp,https://directory.disclose.io/o/yelp-2653ea,api,api_only,1,20.0
 YesWeHack,https://directory.disclose.io/o/yeswehack-8ad001,api,api_only,1,20.0
 Ynab,https://directory.disclose.io/o/ynab-554e69,inferred,guessed,2,41.0
-Yoast,https://directory.disclose.io/o/yoast-f92c01,met,met,2,50.0
+Yoast,https://directory.disclose.io/o/yoast-f92c01,api,api_only,2,43.4
 Yoto,https://directory.disclose.io/o/yoto-22b9fc,inferred,guessed,2,42.7
 Youngcapital,https://directory.disclose.io/o/youngcapital-8802e3,api,api_only,3,63.4
 yourapp,https://directory.disclose.io/o/yourapp-2ec8f1,met,met,2,46.67

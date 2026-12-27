@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:15:56+00:00",
+  "generated_at": "2026-12-27T10:29:49+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -768,10 +768,10 @@
       "name": "avito (avito.ru)",
       "slug": "avito-avito-ru-6574b7",
       "url": "https://directory.disclose.io/o/avito-avito-ru-6574b7",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7708,10 +7708,10 @@
       "name": "nuug",
       "slug": "nuug-f9d920",
       "url": "https://directory.disclose.io/o/nuug-f9d920",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8818,10 +8818,10 @@
       "name": "projectadmission (projectadmission.com)",
       "slug": "projectadmission-projectadmission-com-4f74c9",
       "url": "https://directory.disclose.io/o/projectadmission-projectadmission-com-4f74c9",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9028,10 +9028,10 @@
       "name": "Ragie",
       "slug": "ragie-b89a65",
       "url": "https://directory.disclose.io/o/ragie-b89a65",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 41.7,
       "claimed": false
     },
     {
@@ -9158,10 +9158,10 @@
       "name": "Releasedsoftware",
       "slug": "releasedsoftware-9c9519",
       "url": "https://directory.disclose.io/o/releasedsoftware-9c9519",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -9778,10 +9778,10 @@
       "name": "Servinga",
       "slug": "servinga-bd9d0f",
       "url": "https://directory.disclose.io/o/servinga-bd9d0f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 2,
+      "maturity_score": 46.1,
       "claimed": false
     },
     {
@@ -12348,10 +12348,10 @@
       "name": "Worldstream",
       "slug": "worldstream-8e1c30",
       "url": "https://directory.disclose.io/o/worldstream-8e1c30",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 70.0,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -12498,10 +12498,10 @@
       "name": "Yoast",
       "slug": "yoast-f92c01",
       "url": "https://directory.disclose.io/o/yoast-f92c01",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 43.4,
       "claimed": false
     },
     {
