@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:29:49+00:00",
+  "generated_at": "2026-12-28T11:47:53+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -518,10 +518,10 @@
       "name": "Apicbase",
       "slug": "apicbase-28d575",
       "url": "https://directory.disclose.io/o/apicbase-28d575",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -1868,10 +1868,10 @@
       "name": "cequrity.cc",
       "slug": "cequrity-cc-57a6a1",
       "url": "https://directory.disclose.io/o/cequrity-cc-57a6a1",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -3338,10 +3338,10 @@
       "name": "Engagement_teasers (quidco.com)",
       "slug": "engagement_teasers-quidco-com-0029c6",
       "url": "https://directory.disclose.io/o/engagement_teasers-quidco-com-0029c6",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 70.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 2,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -4258,10 +4258,10 @@
       "name": "gandi",
       "slug": "gandi-e5e12f",
       "url": "https://directory.disclose.io/o/gandi-e5e12f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5338,10 +5338,10 @@
       "name": "imcdb",
       "slug": "imcdb-70de36",
       "url": "https://directory.disclose.io/o/imcdb-70de36",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -5878,10 +5878,10 @@
       "name": "keenetic",
       "slug": "keenetic-b6e5a9",
       "url": "https://directory.disclose.io/o/keenetic-b6e5a9",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -6058,10 +6058,10 @@
       "name": "Knowbe4",
       "slug": "knowbe4-18bfe5",
       "url": "https://directory.disclose.io/o/knowbe4-18bfe5",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -7168,10 +7168,10 @@
       "name": "Moxio",
       "slug": "moxio-e6281c",
       "url": "https://directory.disclose.io/o/moxio-e6281c",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 65.4,
       "claimed": false
     },
     {
@@ -7768,10 +7768,10 @@
       "name": "Ok",
       "slug": "ok-cd1857",
       "url": "https://directory.disclose.io/o/ok-cd1857",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8088,10 +8088,10 @@
       "name": "PayNow (paynow.gg)",
       "slug": "paynow-paynow-gg-31e954",
       "url": "https://directory.disclose.io/o/paynow-paynow-gg-31e954",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 71.67,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
@@ -8508,10 +8508,10 @@
       "name": "pr",
       "slug": "pr-9e44aa",
       "url": "https://directory.disclose.io/o/pr-9e44aa",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -8748,10 +8748,10 @@
       "name": "Programs (lascana.de)",
       "slug": "programs-lascana-de-38f27b",
       "url": "https://directory.disclose.io/o/programs-lascana-de-38f27b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8878,10 +8878,10 @@
       "name": "psvt",
       "slug": "psvt-124819",
       "url": "https://directory.disclose.io/o/psvt-124819",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10078,10 +10078,10 @@
       "name": "Socket",
       "slug": "socket-f61129",
       "url": "https://directory.disclose.io/o/socket-f61129",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 71.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 5,
+      "maturity_score": 100.0,
       "claimed": false
     },
     {
@@ -10948,10 +10948,10 @@
       "name": "The Space",
       "slug": "the-space-ba15ca",
       "url": "https://directory.disclose.io/o/the-space-ba15ca",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 51.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
