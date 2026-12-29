@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:47:53+00:00",
+  "generated_at": "2026-12-29T11:16:47+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -488,10 +488,10 @@
       "name": "Anovum B.V.",
       "slug": "anovum-b-v-7e1000",
       "url": "https://directory.disclose.io/o/anovum-b-v-7e1000",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 70.0,
+      "maturity_score": 65.4,
       "claimed": false
     },
     {
@@ -4138,10 +4138,10 @@
       "name": "Forwardemail",
       "slug": "forwardemail-bde427",
       "url": "https://directory.disclose.io/o/forwardemail-bde427",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -4288,10 +4288,10 @@
       "name": "gaviti",
       "slug": "gaviti-029cc0",
       "url": "https://directory.disclose.io/o/gaviti-029cc0",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7018,10 +7018,10 @@
       "name": "MITE3",
       "slug": "mite3-6e8567",
       "url": "https://directory.disclose.io/o/mite3-6e8567",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7138,10 +7138,10 @@
       "name": "Moonpig",
       "slug": "moonpig-8acfe9",
       "url": "https://directory.disclose.io/o/moonpig-8acfe9",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -7638,10 +7638,10 @@
       "name": "ns-x.eu",
       "slug": "ns-x-eu-4c84d0",
       "url": "https://directory.disclose.io/o/ns-x-eu-4c84d0",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 63.7,
       "claimed": false
     },
     {
@@ -8238,10 +8238,10 @@
       "name": "photographer",
       "slug": "photographer-0ce091",
       "url": "https://directory.disclose.io/o/photographer-0ce091",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10108,10 +10108,10 @@
       "name": "sok (s-ryhma.fi)",
       "slug": "sok-s-ryhma-fi-6b0177",
       "url": "https://directory.disclose.io/o/sok-s-ryhma-fi-6b0177",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10428,10 +10428,10 @@
       "name": "stylight",
       "slug": "stylight-737911",
       "url": "https://directory.disclose.io/o/stylight-737911",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11408,10 +11408,10 @@
       "name": "uaht",
       "slug": "uaht-73b01d",
       "url": "https://directory.disclose.io/o/uaht-73b01d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11728,10 +11728,10 @@
       "name": "ve3zsh",
       "slug": "ve3zsh-3bcbf5",
       "url": "https://directory.disclose.io/o/ve3zsh-3bcbf5",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 51.67,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
