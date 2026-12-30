@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:16:47+00:00",
+  "generated_at": "2026-12-30T10:56:17+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -2078,10 +2078,10 @@
       "name": "Cito",
       "slug": "cito-14b231",
       "url": "https://directory.disclose.io/o/cito-14b231",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 71.67,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
@@ -3838,10 +3838,10 @@
       "name": "Fine Love Dolls",
       "slug": "fine-love-dolls-57b263",
       "url": "https://directory.disclose.io/o/fine-love-dolls-57b263",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 45.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -4218,10 +4218,10 @@
       "name": "Freedom",
       "slug": "freedom-bc2f39",
       "url": "https://directory.disclose.io/o/freedom-bc2f39",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 69.9,
       "claimed": false
     },
     {
@@ -4428,10 +4428,10 @@
       "name": "Gemeente Schouwen-Duiveland",
       "slug": "gemeente-schouwen-duiveland-268501",
       "url": "https://directory.disclose.io/o/gemeente-schouwen-duiveland-268501",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
@@ -6528,10 +6528,10 @@
       "name": "liveandinvestoverseas",
       "slug": "liveandinvestoverseas-6f2fac",
       "url": "https://directory.disclose.io/o/liveandinvestoverseas-6f2fac",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6638,10 +6638,10 @@
       "name": "Lumiradx",
       "slug": "lumiradx-d72a20",
       "url": "https://directory.disclose.io/o/lumiradx-d72a20",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 45.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7038,10 +7038,10 @@
       "name": "Mjobs",
       "slug": "mjobs-67a1fa",
       "url": "https://directory.disclose.io/o/mjobs-67a1fa",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7748,10 +7748,10 @@
       "name": "oda (oda.com)",
       "slug": "oda-oda-com-481f34",
       "url": "https://directory.disclose.io/o/oda-oda-com-481f34",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 41.0,
       "claimed": false
     },
     {
@@ -8428,10 +8428,10 @@
       "name": "Poll Everywhere",
       "slug": "poll-everywhere-cc1ee3",
       "url": "https://directory.disclose.io/o/poll-everywhere-cc1ee3",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 48.33,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -8858,10 +8858,10 @@
       "name": "psiphon",
       "slug": "psiphon-394984",
       "url": "https://directory.disclose.io/o/psiphon-394984",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10778,10 +10778,10 @@
       "name": "taulia",
       "slug": "taulia-adc974",
       "url": "https://directory.disclose.io/o/taulia-adc974",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -11778,10 +11778,10 @@
       "name": "viathinksoft (viathinksoft.com)",
       "slug": "viathinksoft-viathinksoft-com-afc2a1",
       "url": "https://directory.disclose.io/o/viathinksoft-viathinksoft-com-afc2a1",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
