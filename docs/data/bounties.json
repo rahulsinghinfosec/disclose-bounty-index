@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:56:17+00:00",
+  "generated_at": "2026-12-31T11:13:51+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -978,10 +978,10 @@
       "name": "bcb.gov",
       "slug": "bcb-gov-b0e04c",
       "url": "https://directory.disclose.io/o/bcb-gov-b0e04c",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -1848,10 +1848,10 @@
       "name": "ceqsy.nl",
       "slug": "ceqsy-nl-1da6bf",
       "url": "https://directory.disclose.io/o/ceqsy-nl-1da6bf",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 63.7,
       "claimed": false
     },
     {
@@ -2728,10 +2728,10 @@
       "name": "Datadog (datadoghq.eu)",
       "slug": "datadog-datadoghq-eu-bf2815",
       "url": "https://directory.disclose.io/o/datadog-datadoghq-eu-bf2815",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 44.4,
       "claimed": false
     },
     {
@@ -2788,10 +2788,10 @@
       "name": "Decos",
       "slug": "decos-8e6e2c",
       "url": "https://directory.disclose.io/o/decos-8e6e2c",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 95.0,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 65.4,
       "claimed": false
     },
     {
@@ -5628,10 +5628,10 @@
       "name": "Januarylabs",
       "slug": "januarylabs-aa4ec5",
       "url": "https://directory.disclose.io/o/januarylabs-aa4ec5",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 3,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
@@ -5758,10 +5758,10 @@
       "name": "Kaartje2go",
       "slug": "kaartje2go-0de53d",
       "url": "https://directory.disclose.io/o/kaartje2go-0de53d",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 91.67,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -5848,10 +5848,10 @@
       "name": "Kastle",
       "slug": "kastle-94041b",
       "url": "https://directory.disclose.io/o/kastle-94041b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 50.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6668,10 +6668,10 @@
       "name": "lydia-app",
       "slug": "lydia-app-ad4a26",
       "url": "https://directory.disclose.io/o/lydia-app-ad4a26",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -6818,10 +6818,10 @@
       "name": "marvvy",
       "slug": "marvvy-2a0a5b",
       "url": "https://directory.disclose.io/o/marvvy-2a0a5b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -8078,10 +8078,10 @@
       "name": "Pay.nl",
       "slug": "pay-nl-343e79",
       "url": "https://directory.disclose.io/o/pay-nl-343e79",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 73.33,
+      "maturity_score": 69.6,
       "claimed": false
     },
     {
@@ -9348,10 +9348,10 @@
       "name": "ringieraxelspringer",
       "slug": "ringieraxelspringer-46bf0f",
       "url": "https://directory.disclose.io/o/ringieraxelspringer-46bf0f",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10038,10 +10038,10 @@
       "name": "snoopmedia",
       "slug": "snoopmedia-ea8673",
       "url": "https://directory.disclose.io/o/snoopmedia-ea8673",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10288,10 +10288,10 @@
       "name": "stargift",
       "slug": "stargift-76e010",
       "url": "https://directory.disclose.io/o/stargift-76e010",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -10408,10 +10408,10 @@
       "name": "Studo",
       "slug": "studo-045393",
       "url": "https://directory.disclose.io/o/studo-045393",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 67.9,
       "claimed": false
     },
     {
@@ -11748,10 +11748,10 @@
       "name": "Velco",
       "slug": "velco-ee1696",
       "url": "https://directory.disclose.io/o/velco-ee1696",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 68.9,
       "claimed": false
     },
     {
@@ -11868,10 +11868,10 @@
       "name": "visualenc",
       "slug": "visualenc-fed1b0",
       "url": "https://directory.disclose.io/o/visualenc-fed1b0",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -12198,10 +12198,10 @@
       "name": "Werktools",
       "slug": "werktools-e55905",
       "url": "https://directory.disclose.io/o/werktools-e55905",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 3,
-      "maturity_score": 73.33,
+      "maturity_score": 67.1,
       "claimed": false
     },
     {
