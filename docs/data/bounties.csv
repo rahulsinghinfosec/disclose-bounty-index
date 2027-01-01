@@ -81,7 +81,7 @@ avtoshara.kiev,https://directory.disclose.io/o/avtoshara-kiev-ecf3e0,met,met,2,4
 axelspringer,https://directory.disclose.io/o/axelspringer-d7733f,api,api_only,1,20.0
 Axis,https://directory.disclose.io/o/axis-895cef,inferred,guessed,3,68.9
 B 90,https://directory.disclose.io/o/b-90-457fd9,api,api_only,2,40.0
-b17,https://directory.disclose.io/o/b17-e00c26,met,met,2,46.67
+b17,https://directory.disclose.io/o/b17-e00c26,api,api_only,1,20.0
 babiel,https://directory.disclose.io/o/babiel-b67d8f,api,api_only,1,20.0
 babynames,https://directory.disclose.io/o/babynames-f9227d,api,api_only,1,20.0
 babyquip,https://directory.disclose.io/o/babyquip-691313,met,met,2,46.67
@@ -93,7 +93,7 @@ Bakersplus,https://directory.disclose.io/o/bakersplus-f63f38,api,api_only,1,20.0
 Baloise,https://directory.disclose.io/o/baloise-db9537,api,api_only,1,20.0
 bandicam,https://directory.disclose.io/o/bandicam-bce030,api,api_only,1,20.0
 Bang,https://directory.disclose.io/o/bang-5cf438,met,met,2,46.67
-Bare Bitcoin,https://directory.disclose.io/o/bare-bitcoin-9c71f7,met,met,4,93.33
+Bare Bitcoin,https://directory.disclose.io/o/bare-bitcoin-9c71f7,inferred,guessed,3,64.4
 Base27,https://directory.disclose.io/o/base27-7e6c5e,inferred,guessed,3,66.1
 Baton Corporation,https://directory.disclose.io/o/baton-corporation-ce51bd,api,api_only,1,20.0
 bcb.gov,https://directory.disclose.io/o/bcb-gov-b0e04c,api,api_only,1,20.0
@@ -300,7 +300,7 @@ Docs.doppler,https://directory.disclose.io/o/docs-doppler-61fc59,api,api_only,2,
 Docs.dynatrace,https://directory.disclose.io/o/docs-dynatrace-bb3cb7,met,met,2,48.33
 Docs.val,https://directory.disclose.io/o/docs-val-36a653,api,api_only,1,20.0
 Document (co.uk),https://directory.disclose.io/o/document-co-uk-273ecd,inferred,guessed,2,43.7
-Doist,https://directory.disclose.io/o/doist-04076e,met,met,2,46.67
+Doist,https://directory.disclose.io/o/doist-04076e,inferred,guessed,2,42.7
 Doist (todoist.com),https://directory.disclose.io/o/doist-todoist-com-741e83,inferred,guessed,2,42.7
 domainmod,https://directory.disclose.io/o/domainmod-ca9a98,api,api_only,1,20.0
 downnotifier,https://directory.disclose.io/o/downnotifier-2d7f4f,api,api_only,1,20.0
@@ -804,7 +804,7 @@ Palemoon,https://directory.disclose.io/o/palemoon-35b38a,met,met,2,50.0
 Panteia,https://directory.disclose.io/o/panteia-4eed18,inferred,guessed,3,66.1
 Paranoid Secure Hosting,https://directory.disclose.io/o/paranoid-secure-hosting-d90ff9,met,met,4,95.0
 ParnasSys,https://directory.disclose.io/o/parnassys-beede3,inferred,guessed,3,64.4
-Particle,https://directory.disclose.io/o/particle-3905bb,met,met,4,93.33
+Particle,https://directory.disclose.io/o/particle-3905bb,inferred,guessed,3,66.1
 Patchstack,https://directory.disclose.io/o/patchstack-70521b,met,met,2,46.67
 Pay.nl,https://directory.disclose.io/o/pay-nl-343e79,inferred,guessed,3,69.6
 PayNow (paynow.gg),https://directory.disclose.io/o/paynow-paynow-gg-31e954,inferred,guessed,3,67.9
@@ -915,7 +915,7 @@ Rec Room,https://directory.disclose.io/o/rec-room-9e8d6e,met,met,4,96.67
 Reddit,https://directory.disclose.io/o/reddit-85971d,inferred,guessed,3,67.1
 Redpanda,https://directory.disclose.io/o/redpanda-45cbf2,api,api_only,1,20.0
 Releasedsoftware,https://directory.disclose.io/o/releasedsoftware-9c9519,api,api_only,1,20.0
-RemedyMeds,https://directory.disclose.io/o/remedymeds-1f4947,met,met,4,93.33
+RemedyMeds,https://directory.disclose.io/o/remedymeds-1f4947,inferred,guessed,3,66.1
 remindhq,https://directory.disclose.io/o/remindhq-bccf06,met,met,2,46.67
 Remitly,https://directory.disclose.io/o/remitly-ec89d4,met,met,3,70.0
 Rensystems,https://directory.disclose.io/o/rensystems-ecd958,api,api_only,1,20.0
@@ -1064,7 +1064,7 @@ Sveltejs,https://directory.disclose.io/o/sveltejs-6201c2,api,api_only,2,41.7
 Sweap,https://directory.disclose.io/o/sweap-fca1aa,inferred,guessed,3,66.1
 SWIS,https://directory.disclose.io/o/swis-37087a,inferred,guessed,3,64.4
 Swisscom,https://directory.disclose.io/o/swisscom-a8e7c4,inferred,guessed,3,70.6
-sx4x4response,https://directory.disclose.io/o/sx4x4response-b2f1da,met,met,2,46.67
+sx4x4response,https://directory.disclose.io/o/sx4x4response-b2f1da,api,api_only,1,20.0
 symbaloo,https://directory.disclose.io/o/symbaloo-50856f,inferred,guessed,2,42.7
 Sympower,https://directory.disclose.io/o/sympower-42f649,met,met,2,46.67
 SyncEzy,https://directory.disclose.io/o/syncezy-cf3d71,inferred,guessed,2,42.7
@@ -1268,4 +1268,4 @@ Zora,https://directory.disclose.io/o/zora-9faf96,met,met,2,51.67
 zozora,https://directory.disclose.io/o/zozora-a5d70c,api,api_only,1,20.0
 Zwijnenburg Mode,https://directory.disclose.io/o/zwijnenburg-mode-9b8eb3,met,met,3,68.33
 Zürcher Kantonalbank,https://directory.disclose.io/o/zurcher-kantonalbank-d413aa,met,met,4,93.33
-Zürcher Kantonalbank (swisscanto-fondsleitungen.com),https://directory.disclose.io/o/zurcher-kantonalbank-swisscanto-fondsleitungen-com-fb5a32,met,met,4,93.33
+Zürcher Kantonalbank (swisscanto-fondsleitungen.com),https://directory.disclose.io/o/zurcher-kantonalbank-swisscanto-fondsleitungen-com-fb5a32,inferred,guessed,3,66.1

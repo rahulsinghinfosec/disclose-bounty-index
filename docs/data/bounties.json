@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:13:51+00:00",
+  "generated_at": "2027-01-01T11:20:27+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -828,10 +828,10 @@
       "name": "b17",
       "slug": "b17-e00c26",
       "url": "https://directory.disclose.io/o/b17-e00c26",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -948,10 +948,10 @@
       "name": "Bare Bitcoin",
       "slug": "bare-bitcoin-9c71f7",
       "url": "https://directory.disclose.io/o/bare-bitcoin-9c71f7",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 64.4,
       "claimed": false
     },
     {
@@ -3018,10 +3018,10 @@
       "name": "Doist",
       "slug": "doist-04076e",
       "url": "https://directory.disclose.io/o/doist-04076e",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -8058,10 +8058,10 @@
       "name": "Particle",
       "slug": "particle-3905bb",
       "url": "https://directory.disclose.io/o/particle-3905bb",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -9168,10 +9168,10 @@
       "name": "RemedyMeds",
       "slug": "remedymeds-1f4947",
       "url": "https://directory.disclose.io/o/remedymeds-1f4947",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     },
     {
@@ -10658,10 +10658,10 @@
       "name": "sx4x4response",
       "slug": "sx4x4response-b2f1da",
       "url": "https://directory.disclose.io/o/sx4x4response-b2f1da",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -12698,10 +12698,10 @@
       "name": "Zürcher Kantonalbank (swisscanto-fondsleitungen.com)",
       "slug": "zurcher-kantonalbank-swisscanto-fondsleitungen-com-fb5a32",
       "url": "https://directory.disclose.io/o/zurcher-kantonalbank-swisscanto-fondsleitungen-com-fb5a32",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "inferred",
+      "state": "guessed",
+      "maturity_level": 3,
+      "maturity_score": 66.1,
       "claimed": false
     }
   ]
