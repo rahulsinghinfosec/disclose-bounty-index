@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:20:27+00:00",
+  "generated_at": "2027-01-02T10:35:10+00:00",
   "source": "https://api.disclosebot.io/v1/p/directories/adf701/organizations",
   "source_mode": "api",
   "count": 1270,
@@ -2568,10 +2568,10 @@
       "name": "Crestron",
       "slug": "crestron-358062",
       "url": "https://directory.disclose.io/o/crestron-358062",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "api",
+      "state": "api_only",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 40.0,
       "claimed": false
     },
     {
@@ -3148,10 +3148,10 @@
       "name": "eCourtDate",
       "slug": "ecourtdate-5ce225",
       "url": "https://directory.disclose.io/o/ecourtdate-5ce225",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 3,
-      "maturity_score": 70.0,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3248,10 +3248,10 @@
       "name": "emercury",
       "slug": "emercury-331f48",
       "url": "https://directory.disclose.io/o/emercury-331f48",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -3288,10 +3288,10 @@
       "name": "Emsisoft",
       "slug": "emsisoft-86fa7b",
       "url": "https://directory.disclose.io/o/emsisoft-86fa7b",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 50.0,
+      "maturity_score": 42.7,
       "claimed": false
     },
     {
@@ -5618,10 +5618,10 @@
       "name": "jakubboucek",
       "slug": "jakubboucek-22ca54",
       "url": "https://directory.disclose.io/o/jakubboucek-22ca54",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 48.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7788,10 +7788,10 @@
       "name": "one2net",
       "slug": "one2net-c3346b",
       "url": "https://directory.disclose.io/o/one2net-c3346b",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 2,
-      "maturity_score": 46.67,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
@@ -7958,10 +7958,10 @@
       "name": "outokumpu",
       "slug": "outokumpu-4f1bd3",
       "url": "https://directory.disclose.io/o/outokumpu-4f1bd3",
-      "evidence": "met",
-      "state": "met",
+      "evidence": "inferred",
+      "state": "guessed",
       "maturity_level": 2,
-      "maturity_score": 46.67,
+      "maturity_score": 42.0,
       "claimed": false
     },
     {
@@ -9658,10 +9658,10 @@
       "name": "Security",
       "slug": "security-47f7c9",
       "url": "https://directory.disclose.io/o/security-47f7c9",
-      "evidence": "met",
-      "state": "met",
-      "maturity_level": 4,
-      "maturity_score": 93.33,
+      "evidence": "api",
+      "state": "api_only",
+      "maturity_level": 1,
+      "maturity_score": 20.0,
       "claimed": false
     },
     {
